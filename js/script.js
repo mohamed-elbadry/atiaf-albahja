@@ -39,14 +39,18 @@ window.addEventListener('scroll', function () {
 //             closeIcon.classList.add('d-none');
 //         });
 /*--------------nav active----------------------*/
+const currentPage = window.location.pathname.split("/").pop();
+
 const navLinks = document.querySelectorAll('#navLinks .nav-link');
+
 navLinks.forEach(link => {
-    link.addEventListener('click', function () {
-        navLinks.forEach(item => {
-            item.classList.remove('active');
-        });
-        this.classList.add('active');
-    });
+    const linkPage = link.getAttribute("href");
+
+    if (linkPage === currentPage) {
+        link.classList.add("active");
+    } else {
+        link.classList.remove("active");
+    }
 });
 /*--------------nav active----------------------*/
 /*---------------swiper---------------*/
@@ -73,9 +77,16 @@ navLinks.forEach(link => {
     }
   });
 /*---------------swiper---------------*/
-/*------------wow---------------*/
-new WOW().init();
-
+/* ===========================
+             wow 
+       =========================== */
+    function wowActivator() {
+        wow = new WOW({
+            offset: 0
+        });
+        wow.init();
+    }
+    wowActivator();
 
 
 /*------------------------*/
@@ -141,6 +152,11 @@ window.addEventListener("scroll", () => {
     spaceBetween: 24,
     loop: true,
 
+     autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+    },
+
     navigation: {
         nextEl: ".swiper1-next",
         prevEl: ".swiper1-prev",
@@ -172,6 +188,10 @@ window.addEventListener("scroll", () => {
     spaceBetween: 24,
     loop: true,
 
+    autoplay: {
+        delay: 3500,
+        disableOnInteraction: false,
+    },
     navigation: {
         nextEl: ".swiper2-next",
         prevEl: ".swiper2-prev",
@@ -195,7 +215,7 @@ window.addEventListener("scroll", () => {
 
 });
 
-/-----FILTTER------------/
+//-----FILTTER------------//
 document.addEventListener('DOMContentLoaded', () => {
 
     const filterButtons = document.querySelectorAll('.filter-btn');
@@ -242,7 +262,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 });
 
-/*-----------------active switch----------------*/
+//*-----------------active switch----------------*//
 const buttons = document.querySelectorAll(".filter-btn");
 const items = document.querySelectorAll(".card-item");
 
@@ -267,3 +287,90 @@ buttons.forEach(btn => {
         });
     });
 });
+
+/*---------count----------*/
+let target = 1245;
+let counter = document.getElementById("visitorCount");
+
+let current = 0;
+let speed = 10; // كل ما الرقم أقل يبقى أسرع
+
+let interval = setInterval(() => {
+  current += Math.ceil(target / 100); // تقسيم الزيادة
+  if (current >= target) {
+    current = target;
+    clearInterval(interval);
+  }
+  counter.textContent = current.toLocaleString();
+}, speed);
+
+
+/*---------noscroll--------*/
+const navbarCollapse = document.getElementById('navbarSupportedContent');
+
+navbarCollapse.addEventListener('show.bs.collapse', () => {
+  document.body.classList.add('no-scroll');
+});
+
+navbarCollapse.addEventListener('hide.bs.collapse', () => {
+  document.body.classList.remove('no-scroll');
+});
+
+ //-----Artist---------//
+  var swiper = new Swiper(".mySwiper-art", {
+
+    slidesPerView: 5,
+    spaceBetween: 24,
+    loop: true,
+
+     autoplay: {
+        delay: 1500,
+        disableOnInteraction: false,
+    },
+
+     navigation: {
+      prevEl: ".swiper3-prev",
+        nextEl: ".swiper3-next",
+        
+    },
+
+    breakpoints: {
+
+        320: {
+            slidesPerView: 1,
+        },
+
+        768: {
+            slidesPerView: 2,
+        },
+
+        992: {
+            slidesPerView: 5.25,
+        }
+
+    }
+
+});
+
+//----------search----------//
+const searchIcon = document.getElementById("searchIcon");
+    const searchBox = document.getElementById("searchBox");
+    const searchForm = document.getElementById("searchForm");
+
+    // عند الضغط على الأيقونة
+    searchIcon.addEventListener("click", () => {
+        searchIcon.classList.add("d-none");
+        searchBox.classList.remove("d-none");
+
+        searchBox.querySelector("input").focus();
+    });
+
+    // لما يضغط برة الفورم
+    document.addEventListener("click", (e) => {
+
+        if (!searchForm.contains(e.target)) {
+            searchBox.classList.add("d-none");
+            searchIcon.classList.remove("d-none");
+        }
+
+    });

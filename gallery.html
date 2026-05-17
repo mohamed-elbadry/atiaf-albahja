@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/lib/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/lib/owl-carousel/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/lib/owl-carousel/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/lib/humberg/hamburgers.css" />
+    <link rel="stylesheet" href="css/lib/swiper/swiper-bundle.min.css">
+    <!-- <link rel="stylesheet" href="css/lib/animition/animate.css"> -->
+    <link rel="icon" href="img/logo/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <title>gallery</title>
+</head>
+
+<body>
+    <!--Uper-nav-->
+    <div class="position-fixed w-100 z-3 top-0">
+        <div class="uper-nav py-3 bg-primary" id="upNav">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center flex-wrap flex-md-nowrap">
+                    <div class="d-flex gap-3 py-2 align-items-center flex-wrap flex-md-nowrap">
+                        <div class="circle">
+                            <img src="img/icon/phone.svg" alt="phone" class="img-fluid">
+                        </div>
+                        <span class="text-white fw-bold fs-14 m-0 p-0">0555689091</span>
+                        <img src="img/icon/dot.svg" alt="dot" class="w-4 h-10">
+                        <span class="text-white fw-bold fs-14 m-0 p-0">0541411313</span>
+                        <div class="circle">
+                            <img src="img/icon/envelop.svg" alt="envelop" class="img-fluid">
+                        </div>
+                        <span class="text-white fw-bold fs-14 m-0 p-0">info@atyafteam.com</span>
+                    </div>
+                    <div class="d-flex gap-3 py-2 align-items-center">
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/ifacebook.svg" alt="facebook" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/twitter-x-line.svg" alt="twitter" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/tick-tok.svg" alt="tiktok" class="img-fluid">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!--End-Uper-nav-->
+        <!--Start-nav-->
+        <nav class="navbar navbar-expand-lg navbar-light position-fixed z-3 w-100" id="navgate">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo/logo.svg" alt="logo" class="pl-150">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation" id="menu-navigate">
+                    <span><img id="togglicon" src="img/icon/menu.svg" alt=""></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+                        <li class="nav-item">
+                            <a class="nav-link active text-third fw-bold fs-16" aria-current="page"
+                                href="index.html">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-third fw-bold fs-16" href="about.html">من نحن</a>
+                        </li>
+                        <li class="nav-item position-relative dropdown-custom">
+                            <a class="nav-link text-third fw-bold fs-16 d-inline-flex align-items-center"
+                                href="service.html">
+                                خدماتنا
+                                <img src="img/icon/arrow-up.svg" alt="arrow" class="ms-2">
+                            </a>
+                            <ul class="dropdown-menu-custom list-unstyled m-0 p-2 shadow-sm bg-white">
+                                <li>
+                                    <a href="service.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        فرقة اطياف الشعبية
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="service-two.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        فرقة اطياف العارضة
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="service-three.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        فرقة اطياف التصوير الأحترافي
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        إستوديو اطياف للزفات والشيلات
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-third fw-bold fs-16" href="#">الباقات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-third fw-bold fs-16" href="#">تواصل معنا</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex align-items-center gap-3">
+                        <div class="icon-circle border rounded-circle p-2">
+                            <a href="#">
+                                <img src="img/icon/search.svg" alt="search" class="img-fluid">
+                            </a>
+                        </div>
+                        <button class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold" type="submit">إطلب
+                            الخدمة
+                            الأن</button>
+                       <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
+                        <img src="img/icon/users.svg" alt="users">
+                        <span id="visitorCount">0</span> زائر
+                    </span>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Breadcrumb Section Start -->
+    <div class="breadcrumb mb-0">
+        <div class="text-center">
+            <div class="breadcrumb-wrapper-items">
+                <div class="text-center">
+                    <ul class="breadcrumb-items d-flex align-items-center justify-content-center g-8 flex-wrap">
+                        <li>
+                            <a href="index.html" class="fw-bold fs-24 text-third">
+                                الرئيسية
+                            </a>
+                        </li>
+                        <li class="fw-bold fs-24 text-third">
+                            /
+                        </li>
+                        <li class="fw-bold fs-24 text-third">
+                            خدماتنا
+                        </li>
+                        <li class="fw-bold fs-24 text-third">
+                            /
+                        </li>
+                        <li class="fw-bold fs-24 text-third">
+                            إستوديو أطياف للزفات والشيلات
+                        </li>
+                    </ul>
+                    <h2 class="fw-bold fs-32 text-third py-3">
+                        شيلات
+                    </h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Section Start -->
+    <!--end-nav-->
+
+    <div class="video p50">
+        <div class="container">
+            <div class="buttons bg-third border-card py-2 px-3 rounded-5">
+                <div class="d-flex justify-content-between align-items-center flex-wrap">
+                    <a href="#" class="text-font fw-bold fs-16 filter-btn active" data-filter="all">كل المقاطع</a>
+                    <a href="#" class="text-font fw-bold fs-16 filter-btn"data-filter="atyaaf">فرقة اطياف الشعبية</a>
+                     <a href="#" class="text-font fw-bold fs-16 filter-btn" data-filter="ardha">فرقة اطياف العارضة</a>
+                     <a href="#" class="text-font fw-bold fs-16 filter-btn" data-filter="studio">مجموعه أطياف للتصوير الأحترافي</a>
+                     <a href="#" class="text-font fw-bold fs-16 filter-btn" data-filter="shilat">إستوديو أطياف للزفات والشيلات</a>
+                </div>
+            </div>
+            <div class="row pt-5 gy-2 gx-2 py-3">
+                <div class="col-md-4 card-item" data-category="atyaaf">
+                     <img src="img/landing/all.png" alt="atyaf" class="w-100">
+                </div>
+                <div class="col-md-4 card-item" data-category="studio">
+                    <img src="img/landing/group-brand.png" alt="" class="w-100">
+               
+                </div>
+                <div class="col-md-4 card-item" data-category="shilat">
+                   <img src="img/landing/atyaf-shap.png" alt="" class="w-100">
+                </div>
+                <div class="col-md-4 card-item" data-category="ardha">
+                    <img src="img/landing/group-brand.png" alt="" class="w-100">
+                </div>
+                 <div class="col-md-4 card-item" data-category="atyaaf">
+                    <img src="img/landing/atyaf-shap.png" alt="" class="w-100">
+                </div>
+                <div class="col-md-4 card-item"  data-category="studio">
+                    <img src="img/landing/group-brand.png" alt="" class="w-100">
+                </div>
+                <div class="col-md-4 card-item" data-category="shilat">
+                    <img src="img/landing/all.png" alt="atyaf" class="w-100">
+                </div>
+                <div class="col-md-4 card-item"  data-category="studio">
+                   <img src="img/landing/group-brand.png" alt="" class="w-100">
+                </div>
+                <div class="col-md-4 card-item" data-category="ardha">
+                    <img src="img/landing/group-brand.png" alt="" class="w-100">
+                </div>
+                <div class="col-md-4 card-item" data-category="ardha">
+                    <img src="img/landing/group-brand.png" alt="" class="w-100">
+                </div>
+                 <div class="col-md-4 card-item" data-category="atyaaf">
+                    <img src="img/landing/atyaf-shap.png" alt="" class="w-100">
+                </div>
+                <div class="col-md-4 card-item"  data-category="studio">
+                    <img src="img/landing/group-brand.png" alt="" class="w-100">
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center py-2">
+                <h2 class="fw-bold text-primary fs-14">عرض 1 الى 12 من أصل 84 فيديو</h2>
+                <div class="pagination-custom d-flex align-items-center gap-2">
+                    <button class="page-btn">
+                        <img src="img/icon/humbleicons_arrow-up.svg" alt="">
+                    </button>
+                    <button class="page-number active">1</button>
+                    <button class="page-number">2</button>
+                    <button class="page-number">3</button>
+            
+                    <button class="page-btn">
+                        <img src="img/icon/humbleicons_arrow-up.svg" alt="" class="rotate-down">
+                    </button>
+            
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!--footer-->
+     <footer class="footer-section py-5">
+        <div class="container">
+           <div class="row gx-5">
+            <div class="col-md-5">
+            <img src="img/logo/logo.svg" alt="logo" >
+            <p class="py-3 lh-150 fs-20 fw-Regular text-foot">
+              أطياف البهجة شركة سعودية متخصصة في تنظيم الفعاليات وتقديم الفنون الشعبية والعرضة السعودية، بخدمات متكاملة تشمل التصوير الاحترافي، الزفات، الشيلات، والتجهيزات المناسبة للأفراح والمناسبات، لنصنع لكل عميل تجربة مميزة بطابع سعودي أصيل.
+            </p>
+            <h2 class="fw-bold fs-16 text-foot pb-3">
+               إشترك في النشره البريدية 
+            </h2>
+            <div
+                class="d-flex align-items-center justify-content-between border border-primary rounded-5 px-2 py-2 w-100 custom-shadow">
+                <!-- icon + input -->
+                <div class="emaill d-flex align-items-center gap-2 flex-grow-1">
+                    <img src="img/icon/envelop.svg" alt="" class="mr-10">
+            
+                    <input type="email" placeholder="ادخل بريدك الإلكتروني"
+                        class="border-0 bg-transparent outline-0 shadow-none w-100 fs-14 fw-Regular text-third">
+                </div>
+                <!-- send button -->
+                <button class="send-icon btn bg-third text-primary rounded-pill px-4 py-2 fs-14 fw-bold">
+                    إرسال
+                    <img src="img/icon/mynaui_send-solid.svg" alt="">
+                </button>
+            </div>
+           </div>
+           <div class="col-md-4">
+            <h2 class="fs-16 text-third fw-bold">تواصل معنا الآن:</h2>
+            <div class="d-flex flex-column g-8 pt-2">
+                <p class="fw-Regular fs-14 text-lock m-0 p-0">الموقع</p>
+                <div class="footer-primary d-flex g-8 align-items-center">
+                    <img src="img/icon/book.svg" alt="book" class="mp-5">
+                    <h2 class="text-third fs-16 fw-bold">جدة - حي الربوة - شارع بنو تغلب - بجوار مسجد الفرقان</h2>
+                </div>
+            </div>
+             <div class="d-flex flex-column g-8 pt-2">
+                <p class="fw-Regular fs-14 text-lock m-0 p-0">راسلنا عبر البريد الإلكترونى:</p>
+                <div class="footer-primary d-flex g-8 align-items-center">
+                    <img src="img/icon/envelop.svg" alt="book" class="mp-5">
+                    <h2 class="text-third fs-16 fw-bold">info@atyafteam.com</h2>
+                </div>
+            </div>
+            <div class="d-flex flex-column g-8 pt-2">
+                <p class="fw-Regular fs-14 text-lock m-0 p-0">واتساب:</p>
+                <div class="footer-primary d-flex g-8 align-items-center">
+                    <img src="img/icon/whatsapp-fill.svg" alt="book" class="mp-5">
+                    <h2 class="text-third fs-16 fw-bold">0541411313</h2>
+                </div>
+            </div>
+             <div class="d-flex flex-column g-8 pt-2">
+                <p class="fw-Regular fs-14 text-lock m-0 p-0">إتصل بنا عبر الهاتف:</p>
+                <div class="footer-primary d-flex g-8 align-items-center">
+                    <img src="img/icon/call-filled.svg" alt="book" class="mp-5">
+                    <h2 class="text-third fs-16 fw-bold">0555689091 . 0566829827 . 0556135232</h2>
+                </div>
+            </div>
+           </div>
+           <div class="col-md-3  px-3">
+            <h2 class="fs-16 text-third fw-bold">روابط سريعه</h2>
+            <ul class="list-area">
+                <li class="pt-3">
+                    <a href="index.html" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                        الرئيسية
+                    </a>
+                </li>
+                <li class="pt-3">
+                    <a href="about.html" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                       من نحن
+                    </a>
+                </li>
+                <li class="pt-3">
+                    <a href="#" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                      الباقات
+                    </a>
+                </li>
+                 <li class="pt-3">
+                    <a href="#" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                     إطلب الخدمة الأن
+                    </a>
+                </li>
+                 <li class="pt-3">
+                    <a href="#" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                     إطلب الباقة الأن
+                    </a>
+                </li>
+                <li class="pt-3">
+                    <a href="#" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                    أبرز قاعات جدة
+                    </a>
+                </li>
+                <li class="pt-3">
+                    <a href="#" class="text-third fs-16 fw-bold">
+                       <i class="fa-solid fa-chevron-left me-2"></i>
+                    تواصل معنا
+                    </a>
+                </li>
+            </ul>
+            </div>
+           </div>
+           <div class="d-flex align-items-center justify-content-between py-3 flex-wrap">
+             <p class="text-third fw-bold fs-16 p-0 m-0">
+               جميع الحقوق محفوظة لشركة أطياف البهجة ©2026
+             </p>
+             <div class="d-flex gap-3 py-2 align-items-center">
+                        <a href="#" class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                            <img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid">
+                        </a>
+                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                            <img src="img/icon/ifacebook.svg" alt="facebook" class="img-fluid">
+                        </a>
+                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                            <img src="img/icon/twitter-x-line.svg" alt="twitter" class="img-fluid">
+                        </a>
+                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                            <img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid">
+                        </a>
+                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                            <img src="img/icon/youtube-solid.svg" alt="tiktok" class="img-fluid">
+                        </a>
+                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                            <img src="img/icon/tick-tok.svg" alt="tiktok" class="img-fluid">
+                        </a>
+                </div>
+           </div>
+        </div>
+    </footer>
+    <!--footer-->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/owl-carousel/owl.carousel.min.js"></script>
+    <script src="js/swiper/swiper-bundle.min.js"></script>
+    <script src="js/animition/wow.min.js"></script>
+    <script src="js/animition/particles.min.js"></script>
+    <!-- <script src="js/animition/splitting-animation.js"></script> -->
+    <script src="assets/js/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+    <script>
+
+    </script>
+</body>
+
+</html>

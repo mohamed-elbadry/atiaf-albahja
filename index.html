@@ -7,13 +7,13 @@
     <link rel="stylesheet" href="css/lib/bootstrap/bootstrap.min.css" />
     <link rel="stylesheet" href="css/lib/owl-carousel/owl.carousel.min.css" />
     <link rel="stylesheet" href="css/lib/owl-carousel/owl.theme.default.min.css" />
-    <link rel="stylesheet" href="css/lib/humberg/hamburgers.css" />
+    <!-- <link rel="stylesheet" href="css/lib/humberg/hamburgers.css" /> -->
     <link rel="stylesheet" href="css/lib/swiper/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/lib/animition/animate.css">
     <link rel="icon" href="img/logo/logo.svg" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <title>Home</title>
+    <title>شركه اطياف البهجة</title>
 </head>
 
 <body>
@@ -104,13 +104,13 @@
                                 </a>
                             </li>
                             <li>
-                                <a href="#"
+                                <a href="service-three.html"
                                     class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
                                     فرقة اطياف التصوير الأحترافي
                                 </a>
                             </li>
                              <li>
-                                <a href="#"
+                                 <a href="service-for.html"
                                     class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
                                    إستوديو اطياف للزفات والشيلات
                                 </a>
@@ -118,13 +118,13 @@
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-third fw-bold fs-16" href="#">الباقات</a>
+                        <a class="nav-link text-third fw-bold fs-16" href="packages.html">الباقات</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-third fw-bold fs-16" href="#">تواصل معنا</a>
+                        <a class="nav-link text-third fw-bold fs-16" href="contactus.html">تواصل معنا</a>
                     </li>
                 </ul>
-                <form class="d-flex align-items-center gap-3">
+                <!-- <form class="d-flex align-items-center gap-3">
                     <div class="icon-circle border rounded-circle p-2">
                         <a href="#">
                             <img src="img/icon/search.svg" alt="search" class="img-fluid">
@@ -135,15 +135,40 @@
                         الأن</button>
                     <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
                         <img src="img/icon/users.svg" alt="users">
-                        1,245 زائر
+                        <span id="visitorCount">0</span> زائر
                     </span>
+                </form> -->
+                <form class="d-flex align-items-center gap-3 position-relative" id="searchForm">
+                
+                    <!-- Search Icon -->
+                    <div class="icon-circle border rounded-circle p-2" id="searchIcon">
+                        <a href="javascript:void(0)">
+                            <img src="img/icon/search.svg" alt="search" class="img-fluid">
+                        </a>
+                    </div>
+                
+                    <!-- Search Input -->
+                    <div class="search-box d-none" id="searchBox">
+                        <input type="text" placeholder="ابحث هنا..."
+                            class="form-control rounded-4 shadow-none border-0 px-3 text-primary fs-16 fw-Regular">
+                    </div>
+                
+                    <button class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold" type="submit">
+                        إطلب الخدمة الأن
+                    </button>
+                
+                    <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
+                        <img src="img/icon/users.svg" alt="users">
+                        <span id="visitorCount">0</span> زائر
+                    </span>
+                
                 </form>
             </div>
         </div>
     </nav>
     </div>
     <!----video----->
-    <div class="hero-3 wow fadeInUp animate__bounce" data-wow-duration="1.2s" data-wow-delay=".3s">
+    <div class="hero-3 wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay=".3s">
         <div class="video-embed-wrap">
             <video autoplay loop muted playsinline class="h-100">
                 <source src="video/Promo.mov">
@@ -151,8 +176,6 @@
         </div>
     </div>
     <!----video----->
-    
-   
     <!--end-nav-->
     <!--swiper-->
     <div class="swiper-swip pt-50">
@@ -198,7 +221,7 @@
     <div class="about p-115">
         <div class="container">
             <div class="row">
-                <div class="col-md-5 wow slideInLeft wow slideInRight" data-wow-duration="1.2s" data-wow-delay="0.2s">
+                <div class="col-md-5 wow animate__fadeInLeft px-3" data-wow-duration="0.9s" data-wow-delay="0.4s">
                     <div class="img-stack d-flex justify-content-end position-relative">
                         <img src="img/landing/Group.png" alt="group" class="pl-40">
                         <img src="img/landing/icon.png" alt="icon" class="img-icon">
@@ -439,7 +462,7 @@
     </div>
     <!---our services-->
     <!--suitable-->
-    <div class="suitable pt-50">
+    <div class="suitable h-346 r-60 pt-50">
         <div class="container">
             <div class="text-center suitabl  py-80 r-60">
                 <h2 class="fw-bold fs-44 text-third m-0 p-0">خلّي مناسبتك تبدأ بطابع يليق بها</h2>
@@ -686,12 +709,15 @@
         </div>
     </div>
     <!--Achievements-->
-    <!--contact-->
+     <!--contact-->
     <div class="contact p50 px-3">
         <div class="container">
+            <div class="image">
+                <img src="img/background/zafa-back.png" alt="">
+            </div>
             <div class="contact-contin">
-                <div class="row g-3">
-                    <div class="col-md-6">
+                <div class="row gx-5 gy-4">
+                    <div class="col-md-7 wow animate__fadeIn" data-wow-duration="0.8s" data-wow-delay="0.2s">
                         <p class="fw-bold fs-24 text-secondary">تواصل معنا</p>
                         <h2 class="fw-bold fs-44 text-brand py-3">ابدأ تجهيز مناسبتك معنا</h2>
                         <p class="fs-16 fw-Regular text-font lh-150">
@@ -724,13 +750,8 @@
                                 <div class="d-flex flex-column g-5">
                                     <p class="m-0 text-third fs-14 fw-Regular">البريد الألكتروني</p>
                                     <div class="number d-flex align-items-center g-8 flex-wrap flex-lg-nowrap">
-                                        <span class="fw-bold text-third fs-16">0556135232</span>
-                                        <img src="img/icon/dot.svg" alt="dot" class="w-4 h-10">
-                                        <span class="fw-bold text-third fs-16">0566829827</span>
-                                        <img src="img/icon/dot.svg" alt="dot" class="w-4 h-10">
-                                        <span class="fw-bold text-third fs-16">0541411313</span>
-                                        <img src="img/icon/dot.svg" alt="dot" class="w-4 h-10">
-                                        <span class="fw-bold text-third fs-16">0555689091</span>
+                                        <span class="fw-bold text-third fs-16">info@atyafteam.com</span>
+                                        
                                     </div>
                                 </div>
                             </div>
@@ -754,21 +775,23 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-6">
+                    <div class="col-md-5 wow animate__fadeIn" data-wow-duration="0.8s" data-wow-delay="0.4s">
                         <div class="bg-third main-card py-4 px-4 r-32 d-flex flex-column gap-3">
                             <div
-                                class="d-inline-flex align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
+                                class="d-inline-flex input-box align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
                                 <img src="img/icon/user.svg" alt="icon" width="18" height="18">
-                                <input type="text" placeholder="أدخل الأسم كاملا"
-                                    class="border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font">
+                                <input type="text" placeholder="أدخل الأسم كاملا "
+                                    class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font">
+                                    <span class="required-star all-name">*</span>
                             </div>
                             <div
-                                class="d-inline-flex align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
+                                class="d-inline-flex input-box align-items-center g-5 bg-light border rounded-pill px-3 py-2 w-100">
                                 <!-- أيقونة الموبايل -->
                                 <img src="img/icon/mobile-phone.svg" alt="icon" width="18" height="18">
                                 <!-- الانبوت -->
                                 <input type="text" placeholder="رقم الهاتف"
-                                    class="border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100 text-end">
+                                    class="border-0 custom-input  bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100 text-end">
+                                    <span class="required-star phone">*</span>
                                 <!-- الخط -->
                                 <div class="vr"></div>
                                 <!-- الدولة -->
@@ -782,50 +805,53 @@
                                 </div>
                             </div>
                             <div
-                                class="d-inline-flex align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
+                                class="d-inline-flex input-box align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
                                 <img src="img/icon/Frame.svg" alt="icon" width="18" height="18">
                                
-                                <input type="text" placeholder="البريد الإلكتروني"
-                                    class="border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font">
-                                     <!-- <span class="required-star">*</span> -->
+                                <input type="text"  placeholder="البريد الإلكتروني "
+                                    class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font">
+                                     <span class="required-star emile">*</span>
                             </div>
                             <!-- Select -->
-                            <div
-                                class="d-inline-flex align-items-center justify-content-between bg-light border rounded-pill px-3 py-2 w-100">
-                                <select
-                                    class="custom-select border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100">
-                                    <option selected disabled>
-                                        إختر الخدمة
-                                    </option>
+                          <div
+    class="d-inline-flex position-relative align-items-center justify-content-between bg-light border rounded-pill px-3 py-2 w-100">
 
-                                    <option>
-                                        التصوير الاحترافي
-                                    </option>
+    <select
+        required
+        class="custom-select border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100">
 
-                                    <option>
-                                        الزفات والشيلات
-                                    </option>
+        <option selected value="" disabled>
+            إختر الخدمة
+        </option>
 
-                                    <option>
-                                        العرضة السعودية
-                                    </option>
+        <option value="1">
+            التصوير الاحترافي
+        </option>
 
-                                </select>
+        <option value="2">
+            الزفات والشيلات
+        </option>
 
-                                <img src="img/icon/arrow-up-2-light.svg" alt="icon" width="18" height="18">
+        <option value="3">
+            العرضة السعودية
+        </option>
 
-                            </div>
+    </select>
+
+    <span class="required-star text-danger" style="left: 78%;">*</span>
+
+    <img src="img/icon/arrow-up-2-light.svg" alt="icon" width="18" height="18">
+
+</div>
                             <!-- Textarea -->
                             <div class="bg-light border rounded-4 px-3 py-3 w-100 mt-3">
-                                <textarea rows="3" placeholder="أكتب رسالتك هنا..."
-                                    class="border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100 resize-none">
-                               </textarea>
+                                <textarea rows="3" placeholder="أكتب رسالتك هنا..." class="border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100 resize-none"></textarea>
                             </div>
                             <div class="more text-end py-3">
                                 <a href="#"
                                     class="send-icon text-third fs-16 fw-bold bg-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
                                     إرسال
-                                    <img src="img/icon/icon-park_double-up.svg" alt="arrow">
+                                    <img src="img/icon/mynaui_send.svg" alt="arrow">
                                 </a>
                             </div>
                         </div>
@@ -860,11 +886,11 @@
             <div
                 class="d-flex align-items-center justify-content-between border border-primary rounded-5 px-2 py-2 w-100 custom-shadow">
                 <!-- icon + input -->
-                <div class="d-flex align-items-center gap-2 flex-grow-1">
-                    <img src="img/icon/envelop.svg" alt="">
+                <div class="emaill d-flex align-items-center gap-2 flex-grow-1">
+                    <img src="img/icon/envelop.svg" alt="" class="mr-10">
             
                     <input type="email" placeholder="ادخل بريدك الإلكتروني"
-                        class="border-0 bg-transparent outline-0 shadow-none w-100 fs-16 fw-Regular text-third">
+                        class="border-0 bg-transparent outline-0 shadow-none w-100 fs-14 fw-Regular text-third">
                 </div>
                 <!-- send button -->
                 <button class="send-icon btn bg-third text-primary rounded-pill px-4 py-2 fs-14 fw-bold">
@@ -873,38 +899,38 @@
                 </button>
             </div>
            </div>
-           <div class="col-md-4">
+           <div class="col-md-4 mt-3">
             <h2 class="fs-16 text-third fw-bold">تواصل معنا الآن:</h2>
             <div class="d-flex flex-column g-8 pt-2">
                 <p class="fw-Regular fs-14 text-lock m-0 p-0">الموقع</p>
-                <div class="d-flex g-8 align-items-center">
+                <div class="footer-primary d-flex g-8 align-items-center">
                     <img src="img/icon/book.svg" alt="book" class="mp-5">
                     <h2 class="text-third fs-16 fw-bold">جدة - حي الربوة - شارع بنو تغلب - بجوار مسجد الفرقان</h2>
                 </div>
             </div>
              <div class="d-flex flex-column g-8 pt-2">
                 <p class="fw-Regular fs-14 text-lock m-0 p-0">راسلنا عبر البريد الإلكترونى:</p>
-                <div class="d-flex g-8 align-items-center">
+                <div class="footer-primary d-flex g-8 align-items-center">
                     <img src="img/icon/envelop.svg" alt="book" class="mp-5">
                     <h2 class="text-third fs-16 fw-bold">info@atyafteam.com</h2>
                 </div>
             </div>
             <div class="d-flex flex-column g-8 pt-2">
                 <p class="fw-Regular fs-14 text-lock m-0 p-0">واتساب:</p>
-                <div class="d-flex g-8 align-items-center">
+                <div class="footer-primary d-flex g-8 align-items-center">
                     <img src="img/icon/whatsapp-fill.svg" alt="book" class="mp-5">
                     <h2 class="text-third fs-16 fw-bold">0541411313</h2>
                 </div>
             </div>
              <div class="d-flex flex-column g-8 pt-2">
                 <p class="fw-Regular fs-14 text-lock m-0 p-0">إتصل بنا عبر الهاتف:</p>
-                <div class="d-flex g-8 align-items-center">
+                <div class="footer-primary d-flex g-8 align-items-center">
                     <img src="img/icon/call-filled.svg" alt="book" class="mp-5">
                     <h2 class="text-third fs-16 fw-bold">0555689091 . 0566829827 . 0556135232</h2>
                 </div>
             </div>
            </div>
-           <div class="col-md-3  px-3">
+           <div class="col-md-3  px-3 mt-3">
             <h2 class="fs-16 text-third fw-bold">روابط سريعه</h2>
             <ul class="list-area">
                 <li class="pt-3">
@@ -985,9 +1011,9 @@
     <script src="js/owl-carousel/owl.carousel.min.js"></script>
     <script src="js/swiper/swiper-bundle.min.js"></script>
     <script src="js/animition/wow.min.js"></script>
-    <script src="js/animition/particles.min.js"></script>
+    <!-- <script src="js/animition/particles.min.js"></script>
     <script src="js/animition/splitting-animation.js"></script>
-    <script src="assets/js/particles.min.js"></script>
+    <script src="assets/js/particles.min.js"></script> -->
     <script src="js/script.js"></script>
 </body>
 
