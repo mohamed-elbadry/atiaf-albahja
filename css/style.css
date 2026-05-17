@@ -343,6 +343,9 @@ input:focus {
     top: 36%;
     left: 26%;
 }
+.required-star.select{
+  left: 78%;
+}
 select:valid + .required-star{
     opacity: 0;
     visibility: hidden;
@@ -2177,11 +2180,15 @@ padding-block: 100px;
     justify-content: center;
   }
 .our-services {
-    background-image: url(../img/landing/serv.png), url(../img/landing/star-serv.png);
+    background-image:  url(../img/landing/star-serv.png);
     background-repeat: no-repeat;
     background-position: right 45px top 43px, bottom left 30px;
 }
-
+.our-services {
+    background-image: url(../img/landing/star-serv.png);
+    background-repeat: no-repeat;
+    background-position: left 25px  bottom  40px;
+}
   .our-services::before {
     background-image: url(../img/landing/servicess.png);
     position: absolute;
@@ -2269,7 +2276,11 @@ padding-block: 100px;
 .contact .image img{
  width: 120px;
  position: absolute;
- top: 15px;
+ top: -30px;
+ left: 25px;
+}
+.contact .count{
+  width: 130px;
 }
 .chose::before {
     background-image: url(../img/landing/servicess.png);
@@ -2299,6 +2310,21 @@ padding-block: 100px;
     position: relative;
     bottom: 5%;
     right: 7%;
+}
+.required-star.all-name {
+    left: 49%;
+    top: 56%;
+}
+.required-star.phone {
+    top: 61%;
+    right: 63%;
+}
+.required-star.emile {
+    top: 67%;
+    left: 54%;
+}
+.required-star.select{
+  left: 70%;
 }
 }
 /*----lapy--------*/
