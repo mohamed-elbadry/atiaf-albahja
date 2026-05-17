@@ -458,13 +458,18 @@ select:valid + .required-star{
 .p-36 {
   padding-block: 36px;
 }
-
+.p-20{
+  padding-block: 20px;
+}
 .p-40 {
   padding-block: 40px;
 }
 
 .p-48 {
   padding-top: 48px;
+}
+.mt-30{
+  margin-top: -30px;
 }
 .mto-3{
   margin-top: 3px !important;
@@ -514,11 +519,15 @@ select:valid + .required-star{
 .pt-50 {
   padding-top: 50px;
 }
-
+.mt-50{
+  margin-top: 50px;
+}
 .p50 {
   padding-block: 50px;
 }
-
+.p100{
+padding-block: 100px;
+}
 .p-115 {
   padding-block: 115px;
 }
@@ -691,7 +700,7 @@ select:valid + .required-star{
 
 .order-btn:hover {
   background-color: var(--primary-color) !important;
-  border: 1px solid var(--secondary-color);
+  /* border: 1px solid var(--secondary-color); */
 }
 
 .view-link {
@@ -736,7 +745,7 @@ select:valid + .required-star{
 }
 
 .contact-numper:hover {
-  background-color: var(--secondary-color) !important;
+  background-color: var(--primary-color) !important;
   color: #fff !important;
 }
 
@@ -1091,7 +1100,7 @@ select:valid + .required-star{
   position: absolute;
   bottom: 53%;
   right: 5%;
-  z-index: 11;
+  z-index: 2;
 }
 
 /*========================
@@ -1104,9 +1113,9 @@ select:valid + .required-star{
 } */
 
 .our-services {
-    background-image: url(../img/landing/serv.png), url(../img/landing/star-serv.png);
+    background-image:  url(../img/landing/star-serv.png);
     background-repeat: no-repeat;
-    background-position: right 45px top -55px, bottom left -24px;
+    background-position: left 155px bottom 10px;
 }
 
 .our-services .image {
@@ -1147,7 +1156,10 @@ select:valid + .required-star{
   left: 0;
   z-index: -1;
 }
-
+.servi-land{
+   top: -100px;     /* ينزل تحت */
+    right: 5%;
+}
 /*========================
       suitable
 ========================*/
@@ -1169,7 +1181,7 @@ select:valid + .required-star{
   background-image: url(../img/landing/conact.png);
   background-repeat: no-repeat;
   background-position: top center;
-  background-size: 100%;
+  background-size: 100% 310px;
 
   width: 100%;
 }
@@ -1179,10 +1191,10 @@ select:valid + .required-star{
 .contact .image img{
  position: absolute;
     left: -6%;
-    top: -62px;
+    top: -98px;
 }
 .contact-contin {
-  margin-top: 23%;
+  margin-top: -3%;
   position: relative;
   z-index: 2;
 }
@@ -2167,7 +2179,7 @@ select:valid + .required-star{
 .our-services {
     background-image: url(../img/landing/serv.png), url(../img/landing/star-serv.png);
     background-repeat: no-repeat;
-    background-position: right 45px top 120px, bottom left 30px;
+    background-position: right 45px top 43px, bottom left 30px;
 }
 
   .our-services::before {
@@ -2292,22 +2304,22 @@ select:valid + .required-star{
 /*----lapy--------*/
 @media screen and (max-width: 1536px) and (min-width: 1500px) {
     .contact-contin {
-    margin-top: 18%;
+    margin-top: -3%;
     position: relative;
     z-index: 2;
 }
 .our-services {
-    background-image: url(../img/landing/serv.png), url(../img/landing/star-serv.png);
+    background-image: url(../img/landing/star-serv.png);
     background-repeat: no-repeat;
-    background-position: right 45px top -55px, bottom left 14px;
+    background-position: left 35px  bottom  14px;
 }
 .contact .image{
   position: relative;
 }
 .contact .image img{
  position: absolute;
-    left: -6%;
-    top: -62px;
+    left: -7%;
+    top: -102px;
 }
 .zafa::before {
     background-image: url(../img/landing/herita.png);
