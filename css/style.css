@@ -2375,28 +2375,35 @@ padding-block: 100px;
     padding-bottom: 80px; 
 }
 /* نزّل المحتوى لتحت */
-.error-page-section .spacer {
+.spacer {
     position: absolute;
-    bottom: 10px; /* اتحكم في النزول */
+    bottom: -10px; /* اتحكم في النزول */
     left: 50%;
     transform: translateX(-50%);
     width: 100%;
 }
 .design-divider {
-    gap: 8px;
+    position: relative;
+    width: 250px;
+    margin: auto;
 }
 .design-divider .line {
-    width: 80px;
+    width: 250px;
     height: 1px;
-    background-color: #388395; 
-    display: inline-block;
+    background-color: var(--secondary-color); 
+    display: block;
 }
 .design-divider .dot {
-    width: 6px;
-    height: 6px;
-    background-color: #e58e26; /* لون النقطة البرتقالي */
+    width: 10px;
+    height: 10px;
+    background-color: var(--secondary-color);
     border-radius: 50%;
-    display: inline-block;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
 }
 
 /* تحجيم عرض البراجراف عشان يطلع في سطرين بالظبط زي التصميم */
@@ -2426,6 +2433,27 @@ padding-block: 100px;
     color: #fff !important;
     transform: translateY(-2px);
 }
+
+
+
+.data {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("../img/background/data.png");
+    background-size: cover;
+    background-position: center -66%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.image-error {
+    padding: 120px 20px;
+}
+/*-------------error----------*/
 /*========================
        responsive
   ========================*/
