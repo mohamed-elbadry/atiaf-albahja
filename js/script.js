@@ -289,20 +289,27 @@ buttons.forEach(btn => {
 });
 
 /*---------count----------*/
-let target = 1245;
-let counter = document.getElementById("visitorCount");
+window.addEventListener("DOMContentLoaded", () => {
 
-let current = 0;
-let speed = 10; // كل ما الرقم أقل يبقى أسرع
+  let target = 1245;
+  let counter = document.querySelector(".visitorCount");
 
-let interval = setInterval(() => {
-  current += Math.ceil(target / 100); // تقسيم الزيادة
-  if (current >= target) {
-    current = target;
-    clearInterval(interval);
-  }
-  counter.textContent = current.toLocaleString();
-}, speed);
+  if (!counter) return;
+
+  let current = 0;
+
+  let interval = setInterval(() => {
+    current += Math.ceil(target / 100);
+
+    if (current >= target) {
+      current = target;
+      clearInterval(interval);
+    }
+
+    counter.textContent = current.toLocaleString();
+  }, 20);
+
+});
 
 
 /*---------noscroll--------*/
@@ -337,11 +344,11 @@ navbarCollapse.addEventListener('hide.bs.collapse', () => {
     breakpoints: {
 
         320: {
-            slidesPerView: 1,
+            slidesPerView: 2,
         },
 
         768: {
-            slidesPerView: 2,
+            slidesPerView: 3,
         },
 
         992: {
@@ -353,24 +360,38 @@ navbarCollapse.addEventListener('hide.bs.collapse', () => {
 });
 
 //----------search----------//
-const searchIcon = document.getElementById("searchIcon");
-    const searchBox = document.getElementById("searchBox");
-    const searchForm = document.getElementById("searchForm");
+document.querySelectorAll(".search-form").forEach((form) => {
 
-    // عند الضغط على الأيقونة
-    searchIcon.addEventListener("click", () => {
+    const searchIcon = form.querySelector(".search-icon");
+    const searchBox = form.querySelector(".search-box");
+    const input = form.querySelector("input");
+
+    // فتح البحث
+    searchIcon.addEventListener("click", (e) => {
+        e.stopPropagation();
+
         searchIcon.classList.add("d-none");
         searchBox.classList.remove("d-none");
 
-        searchBox.querySelector("input").focus();
+        input.focus();
     });
 
-    // لما يضغط برة الفورم
+    // قفل عند الضغط بره الفورم
     document.addEventListener("click", (e) => {
-
-        if (!searchForm.contains(e.target)) {
+        if (!form.contains(e.target)) {
             searchBox.classList.add("d-none");
             searchIcon.classList.remove("d-none");
         }
-
     });
+
+});
+//----------video------------//
+const videoModal = document.getElementById('videoModal');
+const videoIframe = document.getElementById('youtubeVideo');
+
+// أول ما البوب آب تتقفل، بنمسح الـ src ونرجعه تاني عشان الفيديو يقف
+videoModal.addEventListener('hidden.bs.modal', function () {
+    const currentSrc = videoIframe.src;
+    videoIframe.src = '';
+    videoIframe.src = currentSrc;
+});

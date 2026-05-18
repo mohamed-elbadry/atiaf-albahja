@@ -88,6 +88,13 @@
 .filter-info{
 filter: invert(57%) sepia(83%) saturate(2500%) hue-rotate(-5deg) brightness(105%) contrast(101%);
 }
+.filter-white {
+  filter: brightness(1.1) contrast(1.1);
+}
+.filter-green{
+  filter: invert(35%) sepia(53%) saturate(690%) hue-rotate(146deg) brightness(92%) contrast(92%);
+}
+
 body {
   margin: 0px;
   padding: 0px;
@@ -307,7 +314,79 @@ input:focus {
   padding: 10px 20px;
   border-radius: 40px;
 }
+
+/* الإعدادات الأساسية للنجمة الموحدة */
+/* تنسيق الحاوية للـ Input والـ Label */
+.input-group-custom {
+    direction: rtl;
+}
+
+/* جعل الـ Label يظهر كأنه placeholder حقيقي ومحاذاته على اليمين */
+.custom-placeholder {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d; /* لون رمادي يشبه البليس هولدر الافتراضي */
+    pointer-events: none;
+    transition: all 0.2s ease-in-out;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 4px; /* مسافة ثابتة وصغيرة بين الكلمة والنجمة */
+}
+.custom.phone {
+    position: absolute;
+    left: 0 !important;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d; /* لون رمادي يشبه البليس هولدر الافتراضي */
+    pointer-events: none;
+    transition: all 0.2s ease-in-out;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 4px; /* مسافة ثابتة وصغيرة بين الكلمة والنجمة */
+}
+/* تنسيق النجمة الحمراء لتكون ملاصقة للكلمة تماماً */
 .required-star {
+    color: #dc3545 !important;
+    font-weight: bold;
+}
+
+/* اختفاء الـ Label (الكلمة والنجمة معاً) بمجرد الكتابة أو الـ Focus */
+.custom-input:focus ~ .custom-placeholder,
+.custom-input:not(:placeholder-shown) ~ .custom-placeholder {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-50%) translateX(10px); /* بتتحرك يمين شوية وهي بتختفي */
+}
+
+/* تنسيق خاص بنجمة الـ Select لأن التيكست بتاعه مبيختفيش */
+.required-star-select {
+    position: absolute;
+    right: 90px; /* تظبيط مكانها جنب كلمة إختر الخدمة بالظبط */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #dc3545 !important;
+    font-weight: bold;
+    pointer-events: none;
+    transition: all 0.2s;
+}
+
+/* إخفاء نجمة السلكت عند اختيار خدمة صالحة */
+.custom-select:focus + .required-star-select,
+.custom-select:valid + .required-star-select {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* التأكيد على محاذاة النصوص */
+.custom-input, .custom-select {
+    text-align: right;
+    direction: rtl;
+}
+/* .required-star {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -349,7 +428,7 @@ input:focus {
 select:valid + .required-star{
     opacity: 0;
     visibility: hidden;
-}
+} */
 /*========================
         font-size
   ========================*/
@@ -407,6 +486,12 @@ select:valid + .required-star{
 }
 .h-10 {
   height: 10px;
+}
+.w-80{
+  width: 80px;
+}
+.h-80{
+  height: 80px;
 }
 .w-125{
   width: 125px;
@@ -806,6 +891,25 @@ padding-block: 100px;
 .ordar:hover a {
   color: var(--third-color);
 }
+/* الحالة الافتراضية للأيقونة */
+.music-hover-icon {
+    transition: all 0.3s ease-in-out; /* عشان الألوان تتغير بنعومة تامة */
+    cursor: pointer;
+}
+
+.music-hover-icon img {
+    transition: all 0.3s ease-in-out; /* تنعيم حركة تحول لون الصورة */
+}
+
+/* تأثير الهوفر */
+.music-hover-icon:hover {
+    background-color: #e58e26 !important; /* تلوين الخلفية بالبرتقالي */
+}
+
+/* تحويل السهم/الأيقونة الـ SVG للأبيض بالملي عند الهوفر */
+.music-hover-icon:hover img {
+    filter: brightness(0) invert(1) !important;
+}
 /*---------------nav---------*/
 #navLinks a {
   position: relative;
@@ -928,7 +1032,7 @@ padding-block: 100px;
 }
 
 .navbar .nav-item .nav-link.active {
-  background: var(--circle-color);
+  background: var(--circle-color) !important;
   border: 1px solid #388395;
   border-radius: 200px;
   padding: 10px 15px;
@@ -953,7 +1057,7 @@ padding-block: 100px;
   color: #fff !important;
 }
 .search-box {
-    width: 220px;
+    width: 200px;
     transition: 0.3s;
 }
 
@@ -1197,11 +1301,36 @@ padding-block: 100px;
     top: -98px;
 }
 .contact-contin {
-  margin-top: -3%;
+  margin-top: -1%;
   position: relative;
   z-index: 2;
 }
 
+
+
+.custom-select {
+    cursor: pointer;
+}
+
+/* شكل العناصر */
+.custom-select option {
+    background-color: #ffffff;
+    color: #106277;
+    padding: 10px;
+}
+
+/* العنصر المختار */
+.custom-select option:checked {
+    background-color: #106277;
+    color: #fff;
+    padding: 10px;
+}
+
+/* الهوفر */
+.custom-select option:hover {
+    background-color: #e58e26;
+    color: #fff;
+}
 /*========================
        contact
 ========================*/
@@ -1301,6 +1430,17 @@ padding-block: 100px;
   right: -45%;
   z-index: -1;
 }
+.herit{
+    top: 80px;
+}
+.small-herit{
+  position: absolute;
+  bottom: 15% !important;
+  left: 0;
+}
+
+
+
 
 /*========================
      gallery
@@ -1869,7 +2009,18 @@ padding-block: 100px;
   display: none;
 }
 
+.Clips .swiper-button-prev:hover,
+.Clips .swiper-button-next:hover
+ {
+  background: #e58e26 !important; /* الخلفية برتقالي */
+  border-color: #e58e26 !important;
+  color: #ffffff !important; /* السهم أبيض */
+}
 
+.Clips .swiper-button-next:hover img,
+.Clips .swiper-button-prev:hover img {
+  filter: brightness(0) invert(1) !important;
+}
 
 /* الخلفية العامة للسيكشن */
 .gallery-section {
@@ -2121,13 +2272,167 @@ padding-block: 100px;
     color: #0d7285;
     font-size: 18px;
 }
+/*=======================
+       halls
+==========================
+/* تنسيق الكارد الرئيسي والحواف الكبيرة */
+.video-card {
+  border-radius: 24px !important; /* حواف دائرية كبيرة زي الصورة */
+  overflow: hidden; /* عشان الصورة والـ header ميتطلعش بره الحواف الدائرية */
+  max-width: 600px; /* أو الحجم المناسب لتصميمك */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* الجزء العلوي اللبني */
+.video-card .card-header {
+  background-color: #eef7f9;
+}
+
+.venue-title {
+  color: #106277;
+  font-size: 1.25rem;
+}
+
+/* زرار التشغيل اللي في نص الصورة */
+.play-btn {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(16, 98, 119, 0.7); /* لون زيتي شفاف */
+  border-radius: 50%;
+  backdrop-filter: blur(4px); /* تأثير زجاجي خفيف */
+  transition: transform 0.2s;
+}
+/* .play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+} */
+
+/* أزرار التحكم السفلي */
+.play-control-btn {
+  width: 35px;
+  height: 35px;
+  background-color: #eef7f9;
+  border-radius: 50%;
+  border: none;
+}
+
+.video-time {
+  color: #106277 !important;
+}
+
+.progress-bar {
+  background-color: #106277; /* لون خط البروجرس بار */
+}
+
+
+/* تأكد إن الكلاس ده مكتوب عندك كده عشان يظبط نقطة الارتكاز */
+.video-thumbnail {
+  position: relative;
+}
+
+/* تنسيق الزرار للتوسيط المطلق والسليم 100% */
+.play-btn {
+  width: 60px;
+  height: 60px;
+  
+  /* التوسيط باستخدام السحر ده */
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto; 
+  
+  /* باقي الاستايلات بتاعتك */
+  background-color: rgba(16, 98, 119, 0.7);
+  border-radius: 50%;
+ 
+  z-index: 2; /* عشان تضمن إنه فوق الصورة دايماً */
+}
+
+/* تظبيط الأيقونة جوه الزرار عشان تكون في النص بالظبط */
+.play-btn i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* ترحيل بصري بسيط جداً لليمين لأن أيقونة الـ Play المثلثة بطبيعتها مش متوزعة هندسياً في النص */
+  
+}
+/*=====================
+       error
+======================*/
+/* إعدادات سيكشن الـ 404 */
+.error-page-section {
+    background-image: url('../img/background/404.png');
+    background-size: cover;
+    background-position: center -33%;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+    direction: rtl;
+   position: relative;
+    display: flex;
+    align-items: flex-end; 
+    justify-content: center;
+    padding-bottom: 80px; 
+}
+/* نزّل المحتوى لتحت */
+.error-page-section .spacer {
+    position: absolute;
+    bottom: 10px; /* اتحكم في النزول */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+}
+.design-divider {
+    gap: 8px;
+}
+.design-divider .line {
+    width: 80px;
+    height: 1px;
+    background-color: #388395; 
+    display: inline-block;
+}
+.design-divider .dot {
+    width: 6px;
+    height: 6px;
+    background-color: #e58e26; /* لون النقطة البرتقالي */
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* تحجيم عرض البراجراف عشان يطلع في سطرين بالظبط زي التصميم */
+.max-w-600 {
+    max-width: 600px;
+}
+
+/* تعديل مرونة الأزرار في الهوفر */
+.error-page-section .btn-primary {
+    background-color: #106277 !important;
+    border-color: #106277 !important;
+    transition: all 0.3s ease;
+}
+.error-page-section .btn-primary:hover {
+    background-color: #e58e26 !important;
+    border-color: #e58e26 !important;
+    transform: translateY(-2px);
+}
+
+.error-page-section .btn-outline-primary {
+    color: #106277 !important;
+    border-color: #106277 !important;
+    transition: all 0.3s ease;
+}
+.error-page-section .btn-outline-primary:hover {
+    background-color: #106277 !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+}
 /*========================
        responsive
   ========================*/
 @media screen and (max-width:991px) {
   :root {
   --font-12: 11px;
-  --font-14: 13px;
+  --font-14: 11px;
   --font-16: 15px;
   --font-18: 17px;
   --font-20: 19px;
@@ -2179,6 +2484,12 @@ padding-block: 100px;
     align-items: center;
     justify-content: center;
   }
+  .services-title{
+    margin-top: 90px;
+  }
+  .pl-40 {
+    padding-left: 0px;
+}
 .our-services {
     background-image:  url(../img/landing/star-serv.png);
     background-repeat: no-repeat;
@@ -2187,7 +2498,7 @@ padding-block: 100px;
 .our-services {
     background-image: url(../img/landing/star-serv.png);
     background-repeat: no-repeat;
-    background-position: left 25px  bottom  40px;
+    background-position: left 25px  bottom  0px;
 }
   .our-services::before {
     background-image: url(../img/landing/servicess.png);
@@ -2311,7 +2622,7 @@ padding-block: 100px;
     bottom: 5%;
     right: 7%;
 }
-.required-star.all-name {
+/* .required-star.all-name {
     left: 49%;
     top: 56%;
 }
@@ -2325,12 +2636,30 @@ padding-block: 100px;
 }
 .required-star.select{
   left: 70%;
+} */
+}
+/*----tap----*/
+@media screen and (max-width:991px) and (min-width:768px) {
+  .contact {
+        background: url(../img/landing/conact.png) no-repeat center top;
+        background-size: 100%;
+        width: 100%;
+        min-height: 300px;
+    }
+
+  .contact-contin {
+    margin-top: -5%;
+    position: relative;
+    z-index: 2;
+}
+.g-12{
+  gap: 8px;
 }
 }
 /*----lapy--------*/
 @media screen and (max-width: 1536px) and (min-width: 1500px) {
     .contact-contin {
-    margin-top: -3%;
+    margin-top: -1%;
     position: relative;
     z-index: 2;
 }
@@ -2372,6 +2701,8 @@ padding-block: 100px;
     z-index: -1;
 }
 }
+
+
 
 
 

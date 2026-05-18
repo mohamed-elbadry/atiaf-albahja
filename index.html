@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar">
 
 <head>
     <meta charset="UTF-8">
@@ -10,6 +10,7 @@
     <!-- <link rel="stylesheet" href="css/lib/humberg/hamburgers.css" /> -->
     <link rel="stylesheet" href="css/lib/swiper/swiper-bundle.min.css">
     <!-- <link rel="stylesheet" href="css/lib/animition/animate.css"> -->
+    <link rel="stylesheet" href="css/lib/animi/animate.min.css">
     <link rel="icon" href="img/logo/logo.svg" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
@@ -18,154 +19,137 @@
 
 <body>
     <div class="position-fixed w-100 z-3 top-0">
-         <!--Uper-nav-->
-    <div class="uper-nav py-3 bg-primary" id="upNav">
-        <div class="container">
-            <div class="d-flex justify-content-between align-items-center flex-wrap flex-md-nowrap">
-                <div class="d-flex gap-3 py-2 align-items-center flex-wrap flex-md-nowrap">
-                    <div class="circle">
-                        <img src="img/icon/phone.svg" alt="phone" class="img-fluid">
+        <!--Uper-nav-->
+        <div class="uper-nav py-3 bg-primary" id="upNav">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center flex-wrap flex-md-nowrap">
+                    <div class="d-flex gap-3 py-2 align-items-center flex-wrap flex-md-nowrap">
+                        <div class="circle">
+                            <img src="img/icon/phone.svg" alt="phone" class="img-fluid">
+                        </div>
+                        <span class="text-white fw-bold fs-14 m-0 p-0">0555689091</span>
+                        <img src="img/icon/dot.svg" alt="dot" class="w-4 h-10">
+                        <span class="text-white fw-bold fs-14 m-0 p-0">0541411313</span>
+                        <div class="circle">
+                            <img src="img/icon/envelop.svg" alt="envelop" class="img-fluid">
+                        </div>
+                        <span class="text-white fw-bold fs-14 m-0 p-0">info@atyafteam.com</span>
                     </div>
-                    <span class="text-white fw-bold fs-14 m-0 p-0">0555689091</span>
-                    <img src="img/icon/dot.svg" alt="dot" class="w-4 h-10">
-                    <span class="text-white fw-bold fs-14 m-0 p-0">0541411313</span>
-                    <div class="circle">
-                        <img src="img/icon/envelop.svg" alt="envelop" class="img-fluid">
+                    <div class="d-flex gap-3 py-2 align-items-center">
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/ifacebook.svg" alt="facebook" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/twitter-x-line.svg" alt="twitter" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="circle">
+                            <a href="#">
+                                <img src="img/icon/tick-tok.svg" alt="tiktok" class="img-fluid">
+                            </a>
+                        </div>
                     </div>
-                    <span class="text-white fw-bold fs-14 m-0 p-0">info@atyafteam.com</span>
                 </div>
-                <div class="d-flex gap-3 py-2 align-items-center">
-                    <div class="circle">
-                        <a href="#">
-                            <img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid">
-                        </a>
-                    </div>
-                    <div class="circle">
-                        <a href="#">
-                            <img src="img/icon/ifacebook.svg" alt="facebook" class="img-fluid">
-                        </a>
-                    </div>
-                    <div class="circle">
-                        <a href="#">
-                            <img src="img/icon/twitter-x-line.svg" alt="twitter" class="img-fluid">
-                        </a>
-                    </div>
-                    <div class="circle">
-                        <a href="#">
-                            <img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid">
-                        </a>
-                    </div>
-                    <div class="circle">
-                        <a href="#">
-                            <img src="img/icon/tick-tok.svg" alt="tiktok" class="img-fluid">
-                        </a>
-                    </div>
-                </div>
-            </div>
 
-        </div>
-    </div>
-    <!--End-Uper-nav-->
-    <!--Start-nav-->
-    <nav class="navbar navbar-expand-lg navbar-light w-100" id="navgate">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <img src="img/logo/logo.svg" alt="logo" class="pl-150">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span><img id="togglicon" src="img/icon/menu.svg" alt=""></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
-                    <li class="nav-item">
-                        <a class="nav-link active text-third fw-bold fs-16" aria-current="page" href="index.html">الرئيسية</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-third fw-bold fs-16" href="about.html">من نحن</a>
-                    </li>
-                    <li class="nav-item position-relative dropdown-custom">
-                        <a class="nav-link text-third fw-bold fs-16 d-inline-flex align-items-center" href="service.html">
-                            خدماتنا
-                            <img src="img/icon/arrow-up.svg" alt="arrow" class="ms-2">
-                        </a>
-                        <ul class="dropdown-menu-custom list-unstyled m-0 p-2 shadow-sm bg-white">
-                           <li>
-                                <a href="service.html"
-                                    class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
-                                    فرقة اطياف الشعبية
-                                </a>
-                            </li>
-                            <li>
-                                <a href="service-two.html"
-                                    class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
-                                    فرقة اطياف العارضة
-                                </a>
-                            </li>
-                            <li>
-                                <a href="service-three.html"
-                                    class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
-                                    فرقة اطياف التصوير الأحترافي
-                                </a>
-                            </li>
-                             <li>
-                                 <a href="service-for.html"
-                                    class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
-                                   إستوديو اطياف للزفات والشيلات
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-third fw-bold fs-16" href="packages.html">الباقات</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-third fw-bold fs-16" href="contactus.html">تواصل معنا</a>
-                    </li>
-                </ul>
-                <!-- <form class="d-flex align-items-center gap-3">
-                    <div class="icon-circle border rounded-circle p-2">
-                        <a href="#">
-                            <img src="img/icon/search.svg" alt="search" class="img-fluid">
-                        </a>
-                    </div>
-                    <button class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold" type="submit">إطلب
-                        الخدمة
-                        الأن</button>
-                    <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
-                        <img src="img/icon/users.svg" alt="users">
-                        <span id="visitorCount">0</span> زائر
-                    </span>
-                </form> -->
-                <form class="d-flex align-items-center gap-3 position-relative" id="searchForm">
-                
-                    <!-- Search Icon -->
-                    <div class="icon-circle border rounded-circle p-2" id="searchIcon">
-                        <a href="javascript:void(0)">
-                            <img src="img/icon/search.svg" alt="search" class="img-fluid">
-                        </a>
-                    </div>
-                
-                    <!-- Search Input -->
-                    <div class="search-box d-none" id="searchBox">
-                        <input type="text" placeholder="ابحث هنا..."
-                            class="form-control rounded-4 shadow-none border-0 px-3 text-primary fs-16 fw-Regular">
-                    </div>
-                
-                    <button class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold" type="submit">
-                        إطلب الخدمة الأن
-                    </button>
-                
-                    <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
-                        <img src="img/icon/users.svg" alt="users">
-                        <span id="visitorCount">0</span> زائر
-                    </span>
-                
-                </form>
             </div>
         </div>
-    </nav>
+        <!--End-Uper-nav-->
+        <!--Start-nav-->
+        <nav class="navbar navbar-expand-lg navbar-light w-100" id="navgate">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo/logo.svg" alt="logo" class="pl-150">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span><img id="togglicon" src="img/icon/menu.svg" alt=""></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+                        <li class="nav-item">
+                            <a class="nav-link active text-third fw-bold fs-16" aria-current="page"
+                                href="index.html">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-third fw-bold fs-16" href="about.html">من نحن</a>
+                        </li>
+                        <li class="nav-item position-relative dropdown-custom">
+                            <a class="nav-link text-third fw-bold fs-16 d-inline-flex align-items-center"
+                                href="service.html">
+                                خدماتنا
+                                <img src="img/icon/arrow-up.svg" alt="arrow" class="ms-2">
+                            </a>
+                            <ul class="dropdown-menu-custom list-unstyled m-0 p-2 shadow-sm bg-white">
+                                <li>
+                                    <a href="service.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        فرقة اطياف الشعبية
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="service-two.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        فرقة اطياف العارضة
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="service-three.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        فرقة اطياف التصوير الأحترافي
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="service-for.html"
+                                        class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
+                                        إستوديو اطياف للزفات والشيلات
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-third fw-bold fs-16" href="packages.html">الباقات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-third fw-bold fs-16" href="contactus.html">تواصل معنا</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex align-items-center gap-3 px-3 position-relative search-form">
+                        <!-- Search Icon -->
+                        <div class="icon-circle border rounded-circle p-2 search-icon">
+                            <a href="javascript:void(0)">
+                                <img src="img/icon/search.svg" alt="search" class="img-fluid">
+                            </a>
+                        </div>
+                        <!-- Search Box -->
+                        <div class="search-box d-none">
+                            <input type="text" placeholder="ابحث هنا..."
+                                class="form-control rounded-4 shadow-none border-0 px-3 text-primary fs-16 fw-Regular">
+                        </div>
+                    </form>
+                    <div class="d-flex  align-items-center gap-3 ">
+                        <a href="#" class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold">إطلب اخدمة الأن</a>
+                        <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
+                            <img src="img/icon/users.svg" alt="users">
+                            <span class="visitorCount">0</span> زائر
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </nav>
     </div>
     <!----video----->
     <div class="hero-3 wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay=".3s">
@@ -227,7 +211,7 @@
                         <img src="img/landing/icon.png" alt="icon" class="img-icon">
                     </div>
                 </div>
-                <div class="col-md-7 p-20 wow slideInLeft px-3" data-wow-duration="1.2s" data-wow-delay="0.2s">
+                <div class="col-md-7 p-20 wow animate__slideInLeft px-3" data-wow-duration="1.2s" data-wow-delay="0.2s">
                     <p class="fw-bold fs-24 text-secondary pb-2">من نحن</p>
                     <h2 class="fw-bold text-primary fs-44 pb-3">لماذا أطياف البهجة؟</h2>
                     <p class="text-font fs-20 lh-150 fw-Regular">
@@ -262,9 +246,9 @@
     <!---our services-->
     <div class="our-services p50 position-relative">
         <div class="servi-img position-relative">
-             <img src="img/landing/serv.png" alt="" class="servi-land position-absolute">
+            <img src="img/landing/serv.png" alt="" class="servi-land position-absolute">
         </div>
-       
+
         <div class="container">
             <div class="services-title text-center py-3 wow slideInRight" data-wow-duration="1.2s"
                 data-wow-delay="0.2s">
@@ -276,199 +260,133 @@
                     والتوثيق والتجهيزات الفنية، لنمنح كل مناسبة طابعًا سعوديًا أصيلًا وتنظيمًا يليق بتفاصيلها.
                 </p>
             </div>
-            <div class="row gx-5 gy-4">
-                <div class="col-md-6 wow fadeInUp pb-3" data-wow-duration="1.2s" data-wow-delay="0.3">
-                    <div class="card border-0 position-relative d-inline-block w-100">
-                        <img src="img/landing/Popularity.png" alt="popularity" class="w-100">
-                        <img src="img/landing/popularity-icon.png" alt=""
-                            class="atyaf-icon translate-middle rounded-circle border border-warning border-3 p-1  w-120">
-                        <div class="socile">
-                            <div class="d-flex g-12 py-2 align-items-center">
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/instagram.svg" alt="instagrem"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/youtube-solid.svg" alt="youtube"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/snapchat.svg" alt="snapchat"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
+            <div class="row">
+    <div class="col-md-6 wow animate__animated animate__fadeInUp my-3" data-wow-duration="1.2s" data-wow-delay="0.3s">
+        <div class="card border-0 position-relative d-inline-block w-100">
+            <img src="img/landing/Popularity.png" alt="popularity" class="w-100">
+            <img src="img/landing/popularity-icon.png" alt="" class="atyaf-icon translate-middle rounded-circle border border-warning border-3 p-1 w-120">
+            <div class="socile">
+                <div class="d-flex gap-3 py-2 align-items-center"> <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24"></a>
                     </div>
-                    <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
-                        <a href="#" class="text-brand fw-bold fs-24">فرقة أطياف الشعبية</a>
-                        <a href="#"
-                            class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
-                            قراءة المزيد
-                            <img src="img/icon/arrow-left.svg" alt="arrow">
-                        </a>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/instagram.svg" alt="instagrem" class="img-fluid img-filter w-24"></a>
                     </div>
-                </div>
-                <div class="col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.6s">
-                    <div class="card border-0 position-relative d-inline-block w-100">
-                        <img src="img/landing/alearida.png" alt="popularity" class="w-100">
-                        <img src="img/landing/alearida-icon.png" alt=""
-                            class="atyaf-icon translate-middle rounded-circle border border-arda border-3 p-1  w-120">
-                        <div class="socile">
-                            <div class="d-flex g-12 py-2 align-items-center">
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/instagram.svg" alt="instagrem"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/youtube-solid.svg" alt="youtube"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/snapchat.svg" alt="snapchat"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid img-filter w-24"></a>
                     </div>
-                    <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
-                        <a href="#" class="text-brand fw-bold fs-24">فرقة أطياف العرض السعودية</a>
-                        <a href="#"
-                            class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
-                            قراءة المزيد
-                            <img src="img/icon/arrow-left.svg" alt="arrow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-6  wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.9s">
-                    <div class="card border-0 position-relative d-inline-block w-100">
-                        <img src="img/landing/Photography.png" alt="popularity" class="w-100">
-                        <img src="img/landing/photography-icon.png" alt=""
-                            class="atyaf-icon translate-middle rounded-circle border border-photo border-3 p-1  w-120">
-                        <div class="socile">
-                            <div class="d-flex g-12 py-2 align-items-center">
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/instagram.svg" alt="instagrem"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/youtube-solid.svg" alt="youtube"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/snapchat.svg" alt="snapchat"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
-                        <a href="#" class="text-brand fw-bold fs-24">مجموعة أطياف التصوير الاحترافي</a>
-                        <a href="#"
-                            class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
-                            قراءة المزيد
-                            <img src="img/icon/arrow-left.svg" alt="arrow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-6 wow fadeInUp" data-wow-duration="1.2s" data-wow-delay="1.2s">
-                    <div class="card border-0 position-relative d-inline-block w-100">
-                        <img src="img/landing/Shilat.png" alt="popularity" class="w-100">
-                        <img src="img/landing/Shilat-icon.png" alt=""
-                            class="atyaf-icon translate-middle rounded-circle border border-shilat border-3 p-1  w-120">
-                        <div class="socile">
-                            <div class="d-flex g-12 py-2 align-items-center">
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/instagram.svg" alt="instagrem"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/youtube-solid.svg" alt="youtube"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                                <div
-                                    class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center py-2 px-2">
-                                    <a href="#">
-                                        <img src="img/icon/snapchat.svg" alt="snapchat"
-                                            class="img-fluid img-filter w-24">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
-                        <a href="#" class="text-brand fw-bold fs-24">استوديو أطياف للزفات و الشيلات</a>
-                        <a href="#"
-                            class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
-                            قراءة المزيد
-                            <img src="img/icon/arrow-left.svg" alt="arrow">
-                        </a>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid img-filter w-24"></a>
                     </div>
                 </div>
             </div>
+        </div>
+        <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
+            <a href="#" class="text-brand fw-bold fs-24 text-decoration-none">فرقة أطياف الشعبية</a>
+            <a href="#" class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
+                قراءة المزيد
+                <img src="img/icon/arrow-left.svg" alt="arrow">
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-6 wow animate__animated animate__fadeInUp my-3" data-wow-duration="1.2s" data-wow-delay="0.6s">
+        <div class="card border-0 position-relative d-inline-block w-100">
+            <img src="img/landing/alearida.png" alt="popularity" class="w-100">
+            <img src="img/landing/alearida-icon.png" alt="" class="atyaf-icon translate-middle rounded-circle border border-arda border-3 p-1 w-120">
+            <div class="socile">
+                <div class="d-flex gap-3 py-2 align-items-center">
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/instagram.svg" alt="instagrem" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid img-filter w-24"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
+            <a href="#" class="text-brand fw-bold fs-24 text-decoration-none">فرقة أطياف العرض السعودية</a>
+            <a href="#" class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
+                قراءة المزيد
+                <img src="img/icon/arrow-left.svg" alt="arrow">
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-6 wow animate__animated animate__fadeInUp my-3" data-wow-duration="1.2s" data-wow-delay="0.9s">
+        <div class="card border-0 position-relative d-inline-block w-100">
+            <img src="img/landing/Photography.png" alt="popularity" class="w-100">
+            <img src="img/landing/photography-icon.png" alt="" class="atyaf-icon translate-middle rounded-circle border border-photo border-3 p-1 w-120">
+            <div class="socile">
+                <div class="d-flex gap-3 py-2 align-items-center">
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/instagram.svg" alt="instagrem" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid img-filter w-24"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
+            <a href="#" class="text-brand fw-bold fs-24 text-decoration-none">مجموعة أطياف التصوير الاحترافي</a>
+            <a href="#" class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
+                قراءة المزيد
+                <img src="img/icon/arrow-left.svg" alt="arrow">
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-6 wow animate__animated animate__fadeInUp my-3" data-wow-duration="1.2s" data-wow-delay="1.2s">
+        <div class="card border-0 position-relative d-inline-block w-100">
+            <img src="img/landing/Shilat.png" alt="popularity" class="w-100">
+            <img src="img/landing/Shilat-icon.png" alt="" class="atyaf-icon translate-middle rounded-circle border border-shilat border-3 p-1 w-120">
+            <div class="socile">
+                <div class="d-flex gap-3 py-2 align-items-center">
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/tick-tok.svg" alt="tick" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/instagram.svg" alt="instagrem" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid img-filter w-24"></a>
+                    </div>
+                    <div class="social-icon bg-white rounded-circle d-flex justify-content-center align-items-center p-2">
+                        <a href="#"><img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid img-filter w-24"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer d-flex justify-content-between py-3 px-3 flex-wrap flex-lg-nowrap">
+            <a href="#" class="text-brand fw-bold fs-24 text-decoration-none">استوديو أطياف للزفات و الشيلات</a>
+            <a href="#" class="custom-btn text-primary fs-16 fw-bold border border-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
+                قراءة المزيد
+                <img src="img/icon/arrow-left.svg" alt="arrow">
+            </a>
+        </div>
+    </div>
+</div>
         </div>
     </div>
     <!---our services-->
     <!--suitable-->
     <div class="suitable h-346 r-60 p50">
         <div class="container">
-            <div class="text-center suitabl  py-80 r-60">
+            <div class="text-center suitabl px-3 py-80 r-60">
                 <h2 class="fw-bold fs-44 text-third m-0 p-0">خلّي مناسبتك تبدأ بطابع يليق بها</h2>
                 <p class="fw-Regular fs-20 text-forth py-3">احجز الآن مع أطياف البهجة، ودع فريقنا يصنع لك حضورًا سعوديًا
                     أصيلًا وتجربة لا تُنسى.</p>
@@ -488,232 +406,176 @@
     <!--suitable-->
     <!--Achievements-->
     <div class="achievements p50">
-        <div class="container">
-            <div class="row gy-3 gx-4">
-                <div class="col-md-6">
-                    <p class="fw-bold fs-24 text-secondary">إنجازات نفخر بها</p>
-                    <h2 class="fw-bold fs-44 text-primary">لحظات صنعت حضور أطياف</h2>
+    <div class="container">
+        <div class="row align-items-center"> <div class="col-md-6 wow animate__animated animate__fadeInRight" data-wow-duration="1.2s" data-wow-delay="0.2s">
+                <p class="fw-bold fs-24 text-secondary mb-1">إنجازات نفخر بها</p>
+                <h2 class="fw-bold fs-44 text-primary">لحظات صنعت حضور أطياف</h2>
+            </div>
+            
+            <div class="col-md-6 wow animate__animated animate__fadeInLeft" data-wow-duration="1.2s" data-wow-delay="0.4s">
+                <p class="fw-Regular fs-20 text-font lh-150 mb-0">
+                    نماذج من مشاركات وأعمال أطياف البهجة في المناسبات والفعاليات،
+                    نعرض من خلالها تنوع خدماتنا بين الفنون الشعبية، العرضة السعودية،
+                    التوثيق الإعلامي، والظهور في القنوات والمنصات الرقمية.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="row py-3 wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.6s">
+            
+            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 my-3">
+                <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
+                    <img class="card-img-top" src="img/landing/channels.png" alt="Card image cap">
+                    <div class="social-links position-absolute d-flex gap-2 p-2"> <a href="#" class="social-item circle"><img src="img/icon/youtube-solid.svg" alt="YOUTUBE"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/tick-tok.svg" alt="tiktok"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/snapchat.svg" alt="snapchat"></a>
+                    </div>
+                    <div class="card-body">
+                        <a href="#" class="card-text fw-bold fs-20 text-brand text-decoration-none">الظهور على القنوات الفضائية</a>
+                        <div class="d-flex align-items-center gap-2 pt-3">
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/calendar.svg" alt="calendar" class="pe-1"> 12/04/2026
+                            </a>
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/view.svg" alt="views" class="pe-1">
+                                234 مشاهدة
+                            </a>
+                        </div>
+                    </div>
                 </div>
-                <div class="col-md-6">
-                    <p class="fw-Regular fs-20 text-font lh-150">
-                        نماذج من مشاركات وأعمال أطياف البهجة في المناسبات والفعاليات،
-                        نعرض من خلالها تنوع خدماتنا بين الفنون الشعبية، العرضة السعودية،
-                        التوثيق الإعلامي، والظهور في القنوات والمنصات الرقمية.
-                    </p>
+            </div>
+
+            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 my-3">
+                <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
+                    <img class="card-img-top" src="img/landing/folklore.png" alt="Card image cap">
+                    <div class="social-links position-absolute d-flex gap-2 p-2">
+                        <a href="#" class="social-item circle"><img src="img/icon/youtube-solid.svg" alt="YOUTUBE"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/tick-tok.svg" alt="tiktok"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/snapchat.svg" alt="snapchat"></a>
+                    </div>
+                    <div class="card-body">
+                        <a href="#" class="card-text fw-bold fs-20 text-brand text-decoration-none">أدوار الفلكلور الشعبي</a>
+                        <div class="d-flex align-items-center gap-2 pt-3">
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/calendar.svg" alt="calendar" class="pe-1">
+                                12/04/2026
+                            </a>
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/view.svg" alt="views" class="pe-1">
+                                234 مشاهدة
+                            </a>
+                        </div>
+                    </div>
                 </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 my-3">
+                <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
+                    <img class="card-img-top" src="img/landing/ardha.png" alt="Card image cap">
+                    <div class="social-links position-absolute d-flex gap-2 p-2">
+                        <a href="#" class="social-item circle"><img src="img/icon/youtube-solid.svg" alt="YOUTUBE"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/tick-tok.svg" alt="tiktok"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/snapchat.svg" alt="snapchat"></a>
+                    </div>
+                    <div class="card-body">
+                        <a href="#" class="card-text fw-bold fs-20 text-brand text-decoration-none">فرقة العرضة السعودية</a>
+                        <div class="d-flex align-items-center gap-2 pt-3">
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/calendar.svg" alt="calendar" class="pe-1">
+                                12/04/2026
+                            </a>
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/view.svg" alt="views" class="pe-1">
+                                234 مشاهدة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 my-3">
+                <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
+                    <img class="card-img-top" src="img/landing/channels.png" alt="Card image cap">
+                    <div class="social-links position-absolute d-flex gap-2 p-2"> <a href="#" class="social-item circle"><img src="img/icon/youtube-solid.svg" alt="YOUTUBE"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/tick-tok.svg" alt="tiktok"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/snapchat.svg" alt="snapchat"></a>
+                    </div>
+                    <div class="card-body">
+                        <a href="#" class="card-text fw-bold fs-20 text-brand text-decoration-none">الظهور على القنوات الفضائية</a>
+                        <div class="d-flex align-items-center gap-2 pt-3">
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/calendar.svg" alt="calendar" class="pe-1"> 12/04/2026
+                            </a>
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/view.svg" alt="views" class="pe-1">
+                                234 مشاهدة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 my-3">
+                <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
+                    <img class="card-img-top" src="img/landing/folklore.png" alt="Card image cap">
+                    <div class="social-links position-absolute d-flex gap-2 p-2">
+                        <a href="#" class="social-item circle"><img src="img/icon/youtube-solid.svg" alt="YOUTUBE"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/tick-tok.svg" alt="tiktok"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/snapchat.svg" alt="snapchat"></a>
+                    </div>
+                    <div class="card-body">
+                        <a href="#" class="card-text fw-bold fs-20 text-brand text-decoration-none">أدوار الفلكلور الشعبي</a>
+                        <div class="d-flex align-items-center gap-2 pt-3">
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/calendar.svg" alt="calendar" class="pe-1">
+                                12/04/2026
+                            </a>
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/view.svg" alt="views" class="pe-1">
+                                234 مشاهدة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 my-3">
+                <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
+                    <img class="card-img-top" src="img/landing/ardha.png" alt="Card image cap">
+                    <div class="social-links position-absolute d-flex gap-2 p-2">
+                        <a href="#" class="social-item circle"><img src="img/icon/youtube-solid.svg" alt="YOUTUBE"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/tick-tok.svg" alt="tiktok"></a>
+                        <a href="#" class="social-item circle"><img src="img/icon/snapchat.svg" alt="snapchat"></a>
+                    </div>
+                    <div class="card-body">
+                        <a href="#" class="card-text fw-bold fs-20 text-brand text-decoration-none">فرقة العرضة السعودية</a>
+                        <div class="d-flex align-items-center gap-2 pt-3">
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/calendar.svg" alt="calendar" class="pe-1">
+                                12/04/2026
+                            </a>
+                            <a href="#" class="view-link d-inline-flex align-items-center fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4 text-decoration-none">
+                                <img src="img/icon/view.svg" alt="views" class="pe-1">
+                                234 مشاهدة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
             </div>
-            <div class="row gx-4 gy-5 py-3">
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 pb-3">
-                    <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
-                        <img class="card-img-top" src="img/landing/channels.png" alt="Card image cap">
-                        <div class="social-links position-absolute d-flex g-12 p-2">
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/youtube-solid.svg" alt="YOUTUBE">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/tick-tok.svg" alt="tiktok">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/snapchat.svg" alt="snapchat">
-                            </a>
-                        </div>
-                        <div class="card-body">
-                            <a href="#" class="card-text fw-bold fs-20 text-brand">
-                                الظهور على القنوات الفضائية
-                            </a>
-                            <div class=" d-flex align-items-center g-12 pt-3">
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/calendar.svg" alt="calendar" class="pl-10 mp-3">
-                                    12/04/2026
-                                </a>
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/view.svg" alt="calendar" class="pl-10 mp-3">
-                                    234 مشاهدة
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
-                    <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
-                        <img class="card-img-top" src="img/landing/folklore.png" alt="Card image cap">
-                        <div class="social-links position-absolute d-flex g-12 p-2">
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/youtube-solid.svg" alt="YOUTUBE">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/tick-tok.svg" alt="tiktok">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/snapchat.svg" alt="snapchat">
-                            </a>
-                        </div>
-                        <div class="card-body">
-                            <a href="#" class="card-text fw-bold fs-20 text-brand">
-                                أدوار الفلكلور الشعبي
-                            </a>
-                            <div class="d-flex align-items-center g-12 pt-3">
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/calendar.svg" alt="calendar" class="pl-10 mp-3">
-                                    12/04/2026
-                                </a>
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/view.svg" alt="calendar" class="pl-10 mp-3">
-                                    234 مشاهدة
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
-                    <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
-                        <img class="card-img-top" src="img/landing/ardha.png" alt="Card image cap">
-                        <div class="social-links position-absolute d-flex g-12 p-2">
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/youtube-solid.svg" alt="YOUTUBE">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/tick-tok.svg" alt="tiktok">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/snapchat.svg" alt="snapchat">
-                            </a>
-                        </div>
-                        <div class="card-body">
-                            <a href="#" class="card-text fw-bold fs-20 text-brand">
-                                فرقة العرضة السعودية
-                            </a>
-                            <div class="d-flex align-items-center g-12 pt-3">
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/calendar.svg" alt="calendar" class="pl-10 mp-3">
-                                    12/04/2026
-                                </a>
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/view.svg" alt="calendar" class="pl-10 mp-3">
-                                    234 مشاهدة
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
-                    <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
-                        <img class="card-img-top" src="img/landing/band.png" alt="Card image cap">
-                        <div class="social-links position-absolute d-flex g-12 p-2">
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/youtube-solid.svg" alt="YOUTUBE">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/tick-tok.svg" alt="tiktok">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/snapchat.svg" alt="snapchat">
-                            </a>
-                        </div>
-                        <div class="card-body">
-                            <a href="#" class="card-text fw-bold fs-20 text-brand">
-                                فرقة العرضة السعودية
-                            </a>
-                            <div class="d-flex align-items-center g-12 pt-3">
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/calendar.svg" alt="calendar" class="pl-10 mp-3">
-                                    12/04/2026
-                                </a>
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/view.svg" alt="calendar" class="pl-10 mp-3">
-                                    234 مشاهدة
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
-                    <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
-                        <img class="card-img-top" src="img/landing/show.png" alt="Card image cap">
-                        <div class="social-links position-absolute d-flex g-12 p-2">
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/youtube-solid.svg" alt="YOUTUBE">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/tick-tok.svg" alt="tiktok">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/snapchat.svg" alt="snapchat">
-                            </a>
-                        </div>
-                        <div class="card-body">
-                            <a href="#" class="card-text fw-bold fs-20 text-brand">
-                                فرقة العرضة السعودية
-                            </a>
-                            <div class="d-flex align-items-center g-12 pt-3">
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/calendar.svg" alt="calendar" class="pl-10 mp-3">
-                                    12/04/2026
-                                </a>
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/view.svg" alt="calendar" class="pl-10 mp-3">
-                                    234 مشاهدة
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
-                    <div class="card border-0 r-28 p-2 bg-third main-card position-relative overflow-hidden">
-                        <img class="card-img-top" src="img/landing/song.png" alt="Card image cap">
-                        <div class="social-links position-absolute d-flex g-12 p-2">
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/youtube-solid.svg" alt="YOUTUBE">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/tick-tok.svg" alt="tiktok">
-                            </a>
-                            <a href="#" class="social-item circle">
-                                <img src="img/icon/snapchat.svg" alt="snapchat">
-                            </a>
-                        </div>
-                        <div class="card-body">
-                            <a href="#" class="card-text fw-bold fs-20 text-brand">
-                                فرقة العرضة السعودية
-                            </a>
-                            <div class="d-flex align-items-center g-12 pt-3">
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/calendar.svg" alt="calendar" class="pl-10 mp-3">
-                                    12/04/2026
-                                </a>
-                                <a href="#"
-                                    class="view-link d-inline-flex align-items-center p-0 m-0 fw-Regular fs-14 text-font bg-fifth py-1 px-2 rounded-4">
-                                    <img src="img/icon/view.svg" alt="calendar" class="pl-10 mp-3">
-                                    234 مشاهدة
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="more text-center py-4">
-                <a href="#"
-                    class="custom-more text-third fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center gap-2 text-decoration-none">
-                    المزيد من الفيديوهات
-                    <img src="img/icon/icon-park_double-up.svg" alt="arrow">
-                </a>
-            </div>
+
+        <div class="more text-center py-4 wow animate__animated animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.8s">
+            <a href="#" class="custom-more text-third fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center gap-2 text-decoration-none">
+                المزيد من الفيديوهات
+                <img src="img/icon/icon-park_double-up.svg" alt="arrow">
+            </a>
         </div>
     </div>
+</div>
     <!--Achievements-->
-     <!--contact-->
+    <!--contact-->
     <div class="contact p50">
         <div class="container">
             <img src="img/landing/count-group.png" alt="" class="count mt-30">
@@ -721,8 +583,8 @@
                 <img src="img/background/zafa-back.png" alt="">
             </div>
             <div class="contact-contin">
-                <div class="row gx-5 gy-4">
-                    <div class="col-md-7 wow animate__fadeIn" data-wow-duration="0.8s" data-wow-delay="0.2s">
+                <div class="row">
+                    <div class="col-lg-7 col-12 wow animate__fadeIn" data-wow-duration="0.8s" data-wow-delay="0.2s">
                         <p class="fw-bold fs-24 text-secondary">تواصل معنا</p>
                         <h2 class="fw-bold fs-44 text-brand py-3">ابدأ تجهيز مناسبتك معنا</h2>
                         <p class="fs-16 fw-Regular text-font lh-150">
@@ -748,7 +610,8 @@
                             </div>
                         </div>
                         <div class="py-3">
-                            <div class="contact-numper d-flex g-24 align-items-center bg-cont border border-card py-2 px-4 r-20">
+                            <div
+                                class="contact-numper d-flex g-24 align-items-center bg-cont border border-card py-2 px-4 r-20">
                                 <div class="bg-circle py-1 px-1 rounded-2">
                                     <img src="img/icon/envelop.svg" alt="">
                                 </div>
@@ -756,7 +619,7 @@
                                     <p class="m-0 text-font fs-14 fw-Regular">البريد الألكتروني</p>
                                     <div class="number d-flex align-items-center g-8 flex-wrap flex-lg-nowrap">
                                         <span class="fw-bold text-brand fs-16">info@atyafteam.com</span>
-                                        
+
                                     </div>
                                 </div>
                             </div>
@@ -780,85 +643,80 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-5 wow animate__fadeIn" data-wow-duration="0.8s" data-wow-delay="0.4s">
-                        <div class="bg-third main-card py-4 px-4 r-32 d-flex flex-column gap-3">
-                            <div
-                                class="d-inline-flex input-box align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
-                                <img src="img/icon/user.svg" alt="icon" width="18" height="18">
-                                <input type="text" placeholder="أدخل الأسم كاملا "
-                                    class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font">
-                                    <span class="required-star all-name">*</span>
-                            </div>
-                            <div
-                                class="d-inline-flex input-box align-items-center g-5 bg-light border rounded-pill px-3 py-2 w-100">
-                                <!-- أيقونة الموبايل -->
-                                <img src="img/icon/mobile-phone.svg" alt="icon" width="18" height="18">
-                                <!-- الانبوت -->
-                                <input type="text" placeholder="رقم الهاتف"
-                                    class="border-0 custom-input  bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100 text-end">
-                                    <span class="required-star phone">*</span>
-                                <!-- الخط -->
-                                <div class="vr"></div>
-                                <!-- الدولة -->
-                                <div class="d-flex align-items-center gap-2">
-                                    <img src="img/icon/arrow-up-2-light.svg" alt="arrow" width="12">
+                    <div class="col-lg-5 col-12 wow animate__fadeIn" data-wow-duration="0.8s" data-wow-delay="0.4s">
+                        <div class="bg-white main-card py-4 px-4 mt-3 shadow" style="border-radius: 32px;">
+                            <form class="d-flex flex-column gap-3">
 
-                                    <span class="fs-16 fw-Regular text-font">
-                                        +966
-                                    </span>
-                                    <img src="img/icon/flag-for-saudi-arabia.svg" alt="flag" width="22">
+                                <div
+                                    class="d-flex input-group-custom align-items-center bg-light border rounded-pill g-5 px-3 py-2 w-100 position-relative">
+                                    <img src="img/icon/user.svg" alt="icon" width="18" height="18" class="ms-2">
+                                    <div class="position-relative flex-grow-1">
+                                        <input type="text" placeholder=" "
+                                            class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 text-font w-100 text-end">
+                                        <label class="custom-placeholder">أدخل الإسم كاملا <span
+                                                class="required-star">*</span></label>
+                                    </div>
                                 </div>
-                            </div>
-                            <div
-                                class="d-inline-flex input-box align-items-center gap-2 bg-light border rounded-pill px-3 py-2 w-100">
-                                <img src="img/icon/Frame.svg" alt="icon" width="18" height="18">
-                               
-                                <input type="text"  placeholder="البريد الإلكتروني "
-                                    class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font">
-                                     <span class="required-star emile">*</span>
-                            </div>
-                            <!-- Select -->
-                          <div
-    class="d-inline-flex position-relative align-items-center justify-content-between bg-light border rounded-pill px-3 py-2 w-100">
 
-    <select
-        required
-        class="custom-select border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100">
+                                <div
+                                    class="d-flex input-group-custom align-items-center bg-light border rounded-pill g-5 px-3 py-2 w-100 position-relative">
+                                    <img src="img/icon/mobile-phone.svg" alt="icon" width="18" height="18" class="ms-2">
+                                    <div class="position-relative flex-grow-1">
+                                        <input type="text" placeholder=" "
+                                            class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 text-font w-100 text-start">
+                                        <label class="custom-placeholder placeholder-left">رقم الهاتف <span
+                                                class="required-star">*</span></label>
+                                    </div>
+                                    <div class="vr mx-3 text-muted" style="height: 20px;"></div>
+                                    <div class="d-flex align-items-center gap-2" direction="ltr">
 
-        <option selected value="" disabled>
-            إختر الخدمة
-        </option>
+                                        <span class="fs-16 text-font text-muted">+966</span>
+                                        <img src="img/icon/flag-for-saudi-arabia.svg" alt="flag" width="22">
+                                    </div>
+                                </div>
 
-        <option value="1">
-            التصوير الاحترافي
-        </option>
+                                <div
+                                    class="d-flex input-group-custom align-items-center bg-light border rounded-pill g-5 px-3 py-2 w-100 position-relative">
+                                    <img src="img/icon/Frame.svg" alt="icon" width="18" height="18" class="ms-2">
+                                    <div class="position-relative flex-grow-1">
+                                        <input type="email" placeholder=" "
+                                            class="border-0 custom-input bg-transparent outline-0 shadow-none fs-16 text-font w-100 text-end">
+                                        <label class="custom-placeholder">البريد الإلكتروني <span
+                                                class="required-star">*</span></label>
+                                    </div>
+                                </div>
 
-        <option value="2">
-            الزفات والشيلات
-        </option>
+                                <div
+                                    class="d-flex input-group-custom align-items-center justify-content-between bg-light border g-5 rounded-pill px-3 py-2 w-100 position-relative">
+                                    <div class="position-relative flex-grow-1">
+                                        <select required
+                                            class="custom-select border-0 bg-transparent outline-0 shadow-none fs-16 text-font w-100 pe-2">
+                                            <option selected value="" disabled>إختر الخدمة</option>
+                                            <option value="1">التصوير الاحترافي</option>
+                                            <option value="2">الزفات والشيلات</option>
+                                            <option value="3">العرضة السعودية</option>
+                                        </select>
+                                        <span class="required-star-select">*</span>
+                                    </div>
+                                    <img src="img/icon/arrow-up-2-light.svg" alt="icon" width="14" height="14"
+                                        style="transform: rotate(180deg); pointer-events: none;">
+                                </div>
 
-        <option value="3">
-            العرضة السعودية
-        </option>
+                                <div class="bg-light border px-3 py-3 w-100 mt-2" style="border-radius: 16px;">
+                                    <textarea rows="3" placeholder="أكتب رسالتك هنا..."
+                                        class="border-0 bg-transparent outline-0 shadow-none fs-16 text-font w-100 text-end resize-none"
+                                        style="resize: none;"></textarea>
+                                </div>
 
-    </select>
+                                <div class="more text-end pt-2">
+                                    <button type="submit"
+                                        class="btn send-icon text-white fs-16 fw-bold bg-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2 shadow-sm border-0">
+                                        إرسال
+                                        <img src="img/icon/mynaui_send.svg" alt="arrow" width="16">
+                                    </button>
+                                </div>
 
-    <span class="required-star text-danger select">*</span>
-
-    <img src="img/icon/arrow-up-2-light.svg" alt="icon" width="18" height="18">
-
-</div>
-                            <!-- Textarea -->
-                            <div class="bg-light border rounded-4 px-3 py-3 w-100 mt-3">
-                                <textarea rows="3" placeholder="أكتب رسالتك هنا..." class="border-0 bg-transparent outline-0 shadow-none fs-16 fw-Regular text-font w-100 resize-none"></textarea>
-                            </div>
-                            <div class="more text-end py-3">
-                                <a href="#"
-                                    class="send-icon text-third fs-16 fw-bold bg-primary rounded-5 px-3 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
-                                    إرسال
-                                    <img src="img/icon/mynaui_send.svg" alt="arrow">
-                                </a>
-                            </div>
+                            </form>
                         </div>
                     </div>
                 </div>
@@ -870,8 +728,8 @@
     <div class="office-google-map-wrapper map p50">
         <div class="container">
             <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6678.7619084840835!2d144.9618311901502!3d-37.81450084255415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b4758afc1d%3A0x3119cc820fdfc62e!2sEnvato!5e0!3m2!1sen!2sbd!4v1641984054261!5m2!1sen!2sbd"
-                    style="border:0;" allowfullscreen="" loading="lazy">
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6678.7619084840835!2d144.9618311901502!3d-37.81450084255415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b4758afc1d%3A0x3119cc820fdfc62e!2sEnvato!5e0!3m2!1sen!2sbd!4v1641984054261!5m2!1sen!2sbd"
+                style="border:0;" allowfullscreen="" loading="lazy">
             </iframe>
         </div>
     </div>
@@ -879,135 +737,144 @@
     <!--footer-->
     <footer class="footer-section mt-50 pt-50">
         <div class="container">
-           <div class="row gx-5">
-            <div class="col-md-5">
-            <img src="img/logo/logo.svg" alt="logo" >
-            <p class="py-3 lh-150 fs-20 fw-Regular text-foot">
-              أطياف البهجة شركة سعودية متخصصة في تنظيم الفعاليات وتقديم الفنون الشعبية والعرضة السعودية، بخدمات متكاملة تشمل التصوير الاحترافي، الزفات، الشيلات، والتجهيزات المناسبة للأفراح والمناسبات، لنصنع لكل عميل تجربة مميزة بطابع سعودي أصيل.
-            </p>
-            <h2 class="fw-bold fs-16 text-foot pb-3">
-               إشترك في النشره البريدية 
-            </h2>
-            <div
-                class="d-flex align-items-center justify-content-between border border-primary rounded-5 px-2 py-2 w-100 custom-shadow">
-                <!-- icon + input -->
-                <div class="emaill d-flex align-items-center gap-2 flex-grow-1">
-                    <img src="img/icon/envelop.svg" alt="" class="mr-10">
-            
-                    <input type="email" placeholder="ادخل بريدك الإلكتروني"
-                        class="border-0 bg-transparent outline-0 shadow-none w-100 fs-14 fw-Regular text-third">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="img/logo/logo.svg" alt="logo">
+                    <p class="py-3 lh-150 fs-20 fw-Regular text-foot">
+                        أطياف البهجة شركة سعودية متخصصة في تنظيم الفعاليات وتقديم الفنون الشعبية والعرضة السعودية،
+                        بخدمات متكاملة تشمل التصوير الاحترافي، الزفات، الشيلات، والتجهيزات المناسبة للأفراح والمناسبات،
+                        لنصنع لكل عميل تجربة مميزة بطابع سعودي أصيل.
+                    </p>
+                    <h2 class="fw-bold fs-16 text-foot pb-3">
+                        إشترك في النشره البريدية
+                    </h2>
+                    <div
+                        class="d-flex align-items-center justify-content-between border border-primary rounded-5 px-2 py-2 w-100 custom-shadow">
+                        <!-- icon + input -->
+                        <div class="emaill d-flex align-items-center gap-2 flex-grow-1">
+                            <img src="img/icon/envelop.svg" alt="" class="mr-10">
+
+                            <input type="email" placeholder="ادخل بريدك الإلكتروني"
+                                class="border-0 bg-transparent outline-0 shadow-none w-100 fs-14 fw-Regular text-third">
+                        </div>
+                        <!-- send button -->
+                        <button class="send-icon btn bg-third text-primary rounded-pill px-4 py-2 fs-14 fw-bold">
+                            إرسال
+                            <img src="img/icon/mynaui_send-solid.svg" alt="">
+                        </button>
+                    </div>
                 </div>
-                <!-- send button -->
-                <button class="send-icon btn bg-third text-primary rounded-pill px-4 py-2 fs-14 fw-bold">
-                    إرسال
-                    <img src="img/icon/mynaui_send-solid.svg" alt="">
-                </button>
-            </div>
-           </div>
-           <div class="col-md-4 mt-3">
-            <h2 class="fs-16 text-third fw-bold">تواصل معنا الآن:</h2>
-            <div class="d-flex flex-column g-8 pt-2">
-                <p class="fw-Regular fs-14 text-lock m-0 p-0">الموقع</p>
-                <div class="footer-primary d-flex g-8 align-items-center">
-                    <img src="img/icon/book.svg" alt="book" class="mp-5">
-                    <h2 class="text-third fs-16 fw-bold">جدة - حي الربوة - شارع بنو تغلب - بجوار مسجد الفرقان</h2>
+                <div class="col-md-4 mt-3">
+                    <h2 class="fs-16 text-third fw-bold">تواصل معنا الآن:</h2>
+                    <div class="d-flex flex-column g-8 pt-2">
+                        <p class="fw-Regular fs-14 text-lock m-0 p-0">الموقع</p>
+                        <div class="footer-primary d-flex g-8 align-items-center">
+                            <img src="img/icon/book.svg" alt="book" class="mp-5">
+                            <h2 class="text-third fs-16 fw-bold">جدة - حي الربوة - شارع بنو تغلب - بجوار مسجد الفرقان
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column g-8 pt-2">
+                        <p class="fw-Regular fs-14 text-lock m-0 p-0">راسلنا عبر البريد الإلكترونى:</p>
+                        <div class="footer-primary d-flex g-8 align-items-center">
+                            <img src="img/icon/envelop.svg" alt="book" class="mp-5">
+                            <h2 class="text-third fs-16 fw-bold">info@atyafteam.com</h2>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column g-8 pt-2">
+                        <p class="fw-Regular fs-14 text-lock m-0 p-0">واتساب:</p>
+                        <div class="footer-primary d-flex g-8 align-items-center">
+                            <img src="img/icon/whatsapp-fill.svg" alt="book" class="mp-5">
+                            <h2 class="text-third fs-16 fw-bold">0541411313</h2>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column g-8 pt-2">
+                        <p class="fw-Regular fs-14 text-lock m-0 p-0">إتصل بنا عبر الهاتف:</p>
+                        <div class="footer-primary d-flex g-8 align-items-center">
+                            <img src="img/icon/call-filled.svg" alt="book" class="mp-5">
+                            <h2 class="text-third fs-16 fw-bold">0555689091 . 0566829827 . 0556135232</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3  px-3 mt-3">
+                    <h2 class="fs-16 text-third fw-bold">روابط سريعة</h2>
+                    <ul class="list-area">
+                        <li class="pt-3">
+                            <a href="index.html" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                الرئيسية
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="about.html" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                من نحن
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                الباقات
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                إطلب الخدمة الأن
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                إطلب الباقة الأن
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                أبرز قاعات جدة
+                            </a>
+                        </li>
+                        <li class="pt-3">
+                            <a href="#" class="text-third fs-16 fw-bold">
+                                <i class="fa-solid fa-chevron-left me-2"></i>
+                                تواصل معنا
+                            </a>
+                        </li>
+                    </ul>
                 </div>
             </div>
-             <div class="d-flex flex-column g-8 pt-2">
-                <p class="fw-Regular fs-14 text-lock m-0 p-0">راسلنا عبر البريد الإلكترونى:</p>
-                <div class="footer-primary d-flex g-8 align-items-center">
-                    <img src="img/icon/envelop.svg" alt="book" class="mp-5">
-                    <h2 class="text-third fs-16 fw-bold">info@atyafteam.com</h2>
+            <div class="d-flex align-items-center justify-content-between py-3 flex-wrap">
+                <p class="text-third fw-bold fs-16 p-0 m-0">
+                    جميع الحقوق محفوظة لشركة أطياف البهجة ©2026
+                </p>
+                <div class="d-flex gap-3 py-2 align-items-center">
+                    <a href="#"
+                        class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                        <img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid">
+                    </a>
+                    <a href="#"
+                        class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                        <img src="img/icon/ifacebook.svg" alt="facebook" class="img-fluid">
+                    </a>
+                    <a href="#"
+                        class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                        <img src="img/icon/twitter-x-line.svg" alt="twitter" class="img-fluid">
+                    </a>
+                    <a href="#"
+                        class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                        <img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid">
+                    </a>
+                    <a href="#"
+                        class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                        <img src="img/icon/youtube-solid.svg" alt="tiktok" class="img-fluid">
+                    </a>
+                    <a href="#"
+                        class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
+                        <img src="img/icon/tick-tok.svg" alt="tiktok" class="img-fluid">
+                    </a>
                 </div>
             </div>
-            <div class="d-flex flex-column g-8 pt-2">
-                <p class="fw-Regular fs-14 text-lock m-0 p-0">واتساب:</p>
-                <div class="footer-primary d-flex g-8 align-items-center">
-                    <img src="img/icon/whatsapp-fill.svg" alt="book" class="mp-5">
-                    <h2 class="text-third fs-16 fw-bold">0541411313</h2>
-                </div>
-            </div>
-             <div class="d-flex flex-column g-8 pt-2">
-                <p class="fw-Regular fs-14 text-lock m-0 p-0">إتصل بنا عبر الهاتف:</p>
-                <div class="footer-primary d-flex g-8 align-items-center">
-                    <img src="img/icon/call-filled.svg" alt="book" class="mp-5">
-                    <h2 class="text-third fs-16 fw-bold">0555689091 . 0566829827 . 0556135232</h2>
-                </div>
-            </div>
-           </div>
-           <div class="col-md-3  px-3 mt-3">
-            <h2 class="fs-16 text-third fw-bold">روابط سريعه</h2>
-            <ul class="list-area">
-                <li class="pt-3">
-                    <a href="index.html" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                        الرئيسية
-                    </a>
-                </li>
-                <li class="pt-3">
-                    <a href="about.html" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                       من نحن
-                    </a>
-                </li>
-                <li class="pt-3">
-                    <a href="#" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                      الباقات
-                    </a>
-                </li>
-                 <li class="pt-3">
-                    <a href="#" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                     إطلب الخدمة الأن
-                    </a>
-                </li>
-                 <li class="pt-3">
-                    <a href="#" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                     إطلب الباقة الأن
-                    </a>
-                </li>
-                <li class="pt-3">
-                    <a href="#" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                    أبرز قاعات جدة
-                    </a>
-                </li>
-                <li class="pt-3">
-                    <a href="#" class="text-third fs-16 fw-bold">
-                       <i class="fa-solid fa-chevron-left me-2"></i>
-                    تواصل معنا
-                    </a>
-                </li>
-            </ul>
-            </div>
-           </div>
-           <div class="d-flex align-items-center justify-content-between py-3 flex-wrap">
-             <p class="text-third fw-bold fs-16 p-0 m-0">
-               جميع الحقوق محفوظة لشركة أطياف البهجة ©2026
-             </p>
-             <div class="d-flex gap-3 py-2 align-items-center">
-                        <a href="#" class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
-                            <img src="img/icon/youtube-solid.svg" alt="youtube" class="img-fluid">
-                        </a>
-                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
-                            <img src="img/icon/ifacebook.svg" alt="facebook" class="img-fluid">
-                        </a>
-                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
-                            <img src="img/icon/twitter-x-line.svg" alt="twitter" class="img-fluid">
-                        </a>
-                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
-                            <img src="img/icon/snapchat.svg" alt="snapchat" class="img-fluid">
-                        </a>
-                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
-                            <img src="img/icon/youtube-solid.svg" alt="tiktok" class="img-fluid">
-                        </a>
-                        <a href="#"class="icon-circle border border-1 rounded-circle d-inline-flex justify-content-center align-items-center w-32 h-32">
-                            <img src="img/icon/tick-tok.svg" alt="tiktok" class="img-fluid">
-                        </a>
-                </div>
-           </div>
         </div>
     </footer>
     <!--footer-->
@@ -1015,7 +882,8 @@
     <script src="js/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="js/owl-carousel/owl.carousel.min.js"></script>
     <script src="js/swiper/swiper-bundle.min.js"></script>
-    <script src="js/animition/wow.min.js"></script>
+    <script src="js/animi/wow.min.js"></script>
+    <!-- <script src="js/animition/wow.min.js"></script> -->
     <!-- <script src="js/animition/particles.min.js"></script>
     <script src="js/animition/splitting-animation.js"></script>
     <script src="assets/js/particles.min.js"></script> -->

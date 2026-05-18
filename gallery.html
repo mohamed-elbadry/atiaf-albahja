@@ -68,14 +68,14 @@
         </div>
         <!--End-Uper-nav-->
         <!--Start-nav-->
-        <nav class="navbar navbar-expand-lg navbar-light position-fixed z-3 w-100" id="navgate">
+       <nav class="navbar navbar-expand-lg navbar-light w-100" id="navgate">
             <div class="container">
                 <a class="navbar-brand" href="#">
                     <img src="img/logo/logo.svg" alt="logo" class="pl-150">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation" id="menu-navigate">
+                    aria-expanded="false" aria-label="Toggle navigation">
                     <span><img id="togglicon" src="img/icon/menu.svg" alt=""></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -113,7 +113,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#"
+                                    <a href="service-for.html"
                                         class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
                                         إستوديو اطياف للزفات والشيلات
                                     </a>
@@ -121,26 +121,32 @@
                             </ul>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-third fw-bold fs-16" href="#">الباقات</a>
+                            <a class="nav-link text-third fw-bold fs-16" href="packages.html">الباقات</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-third fw-bold fs-16" href="#">تواصل معنا</a>
+                            <a class="nav-link text-third fw-bold fs-16" href="contactus.html">تواصل معنا</a>
                         </li>
                     </ul>
-                    <form class="d-flex align-items-center gap-3">
-                        <div class="icon-circle border rounded-circle p-2">
-                            <a href="#">
+                    <form class="d-flex align-items-center gap-3 px-3 position-relative search-form">
+                        <!-- Search Icon -->
+                        <div class="icon-circle border rounded-circle p-2 search-icon">
+                            <a href="javascript:void(0)">
                                 <img src="img/icon/search.svg" alt="search" class="img-fluid">
                             </a>
                         </div>
-                        <button class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold" type="submit">إطلب
-                            الخدمة
-                            الأن</button>
-                       <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
-                        <img src="img/icon/users.svg" alt="users">
-                        <span id="visitorCount">0</span> زائر
-                    </span>
+                        <!-- Search Box -->
+                        <div class="search-box d-none">
+                            <input type="text" placeholder="ابحث هنا..."
+                                class="form-control rounded-4 shadow-none border-0 px-3 text-primary fs-16 fw-Regular">
+                        </div>
                     </form>
+                    <div class="d-flex  align-items-center gap-3 ">
+                        <a href="#" class="custom-btn btn bg-third rounded-4 text-primary fs-16 fw-bold">إطلب اخدمة الأن</a>
+                        <span class="text-secondary d-flex align-items-center gap-2 fw-bold fs-14 m-0 p-0">
+                            <img src="img/icon/users.svg" alt="users">
+                            <span class="visitorCount">0</span> زائر
+                        </span>
+                    </div>
                 </div>
             </div>
         </nav>
@@ -261,8 +267,8 @@
             <h2 class="fw-bold fs-16 text-foot pb-3">
                إشترك في النشره البريدية 
             </h2>
-            <div
-                class="d-flex align-items-center justify-content-between border border-primary rounded-5 px-2 py-2 w-100 custom-shadow">
+            < <div
+                class="d-flex align-items-center justify-content-between border border-primary rounded-5 px-2 py-2 w-100 custom-shadow flex-wrap g-5">
                 <!-- icon + input -->
                 <div class="emaill d-flex align-items-center gap-2 flex-grow-1">
                     <img src="img/icon/envelop.svg" alt="" class="mr-10">
@@ -309,7 +315,7 @@
             </div>
            </div>
            <div class="col-md-3  px-3">
-            <h2 class="fs-16 text-third fw-bold">روابط سريعه</h2>
+            <h2 class="fs-16 text-third fw-bold">روابط سريعة</h2>
             <ul class="list-area">
                 <li class="pt-3">
                     <a href="index.html" class="text-third fs-16 fw-bold">
