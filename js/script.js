@@ -386,12 +386,77 @@ document.querySelectorAll(".search-form").forEach((form) => {
 
 });
 //----------video------------//
-const videoModal = document.getElementById('videoModal');
-const videoIframe = document.getElementById('youtubeVideo');
 
-// أول ما البوب آب تتقفل، بنمسح الـ src ونرجعه تاني عشان الفيديو يقف
-videoModal.addEventListener('hidden.bs.modal', function () {
-    const currentSrc = videoIframe.src;
-    videoIframe.src = '';
-    videoIframe.src = currentSrc;
+
+
+//-------------modal-social-------------//
+  //>> Video Popup Start <<//
+        $(".img-popup").magnificPopup({
+            type: "image",
+            gallery: {
+                enabled: true,
+            },
+        });
+
+        $('.video-popup').magnificPopup({
+            type: 'iframe',
+            callbacks: {}
+        });
+
+        $('.tiktok-popup').on('click', function(e) {
+            e.preventDefault();
+            const videoId = $(this).attr('href').split('/video/')[1]?.split('?')[0];
+            $.magnificPopup.open({
+                items: {
+                    src: `<div style="width:340px; height:auto; margin:auto;">
+                            <iframe src="https://www.tiktok.com/embed/v2/${videoId}"
+                                width="340" height="750" frameborder="0"
+                                allow="autoplay; encrypted-media" allowfullscreen>
+                            </iframe>
+                        </div>`,
+                    type: 'inline'
+                }
+            });
+        });
+$('.snapchat-popup').on('click', function(e) {
+    e.preventDefault();
+    
+    const snapUrl = $(this).attr('href');
+    
+    // Extract the Snap ID from URL
+    const snapId = snapUrl.split('/spotlight/')[1]?.split('?')[0];
+    const embedUrl = `https://www.snapchat.com/spotlight/${snapId}`;
+    
+    $('body').append(`
+        <div id="snap-modal" style="
+            position: fixed; top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.85);
+            z-index: 9999;
+            display: flex; align-items: center; justify-content: center;
+        ">
+            <div style="position: relative; width: 340px;">
+                <button id="close-snap" style="
+                    position: absolute; top: -40px; right: 0;
+                    background: none; border: none;
+                    color: white; font-size: 28px; cursor: pointer;
+                ">✕</button>
+
+                <iframe 
+                    src="${embedUrl}"
+                    width="340" 
+                    height="700"
+                    style="border-radius: 16px; border: none;"
+                    allow="autoplay; encrypted-media"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    `);
+
+    $('#close-snap, #snap-modal').on('click', function(e) {
+        if (e.target === this) $('#snap-modal').remove();
+    });
+    
+    $('#close-snap').on('click', () => $('#snap-modal').remove());
 });
