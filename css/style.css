@@ -514,7 +514,12 @@ select:valid + .required-star{
   min-height: 400px;
   height: 100%;
 }
-
+.w-480{
+  width: 480px;
+}
+.h-410{
+  height: 420px;
+}
 .h-640 {
   height: 640px;
   object-fit: contain;
@@ -634,7 +639,9 @@ padding-block: 100px;
 .lh-150 {
   line-height: 150%;
 }
-
+.r-32{
+  border-radius: 32px;
+}
 .radius {
   border-radius: 200px;
 }
@@ -2495,7 +2502,7 @@ padding-block: 100px;
   --font-20: 19px;
   --font-24: 23px;
   --font-32: 31px;
-  --font-44: 43qqpx
+  --font-44: 43px;
 }
 .p100{
 padding-block: 50px;
@@ -2779,8 +2786,18 @@ padding-block: 50px;
 padding-block: 50px;
 }
 }
-
-
+@media screen and (max-width:1400px) {
+  :root {
+  --font-12: 11px;
+  --font-14: 11px;
+  --font-16: 15px;
+  --font-18: 17px;
+  --font-20: 19px;
+  --font-24: 23px;
+  --font-32: 31px;
+  --font-44: 43px;
+}
+}
 
 
 
