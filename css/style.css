@@ -95,7 +95,9 @@ filter: invert(57%) sepia(83%) saturate(2500%) hue-rotate(-5deg) brightness(105%
 .filter-green{
   filter: invert(35%) sepia(53%) saturate(690%) hue-rotate(146deg) brightness(92%) contrast(92%);
 }
-
+.white-icon{
+    filter: brightness(0) invert(1);
+}
 body {
   margin: 0px;
   padding: 0px;
@@ -508,6 +510,12 @@ select:valid + .required-star{
 .h-346 {
   min-height: 346px;
   height: 100%;
+}
+.w-507{
+  width: 507px;
+}
+.h-660{
+  height: 660px;
 }
 .h-244{
   height: 244px;
@@ -1305,6 +1313,45 @@ padding-block: 100px;
    top: -100px;     /* ينزل تحت */
     right: 5%;
 }
+
+
+
+
+/*----------icons---------*/
+.service-card{
+    transition: 0.4s ease;
+}
+
+.service-card:hover{
+    background-color: #0d7285 !important;
+}
+
+/* النصوص تبقى أبيض */
+.service-card:hover h3,
+.service-card:hover p,
+.service-card:hover li,
+.service-card:hover span{
+    color: #fff !important;
+}
+
+/* الأيقونة اللي قبل الـ li */
+.service-card:hover .package-features li::before{
+    color: #fff;
+}
+
+/* الزرار */
+.service-card:hover a{
+    background-color: #fff !important;
+    color: #0d7285 !important;
+}
+
+/* الأيقونة جوه الزرار */
+.service-card:hover .white-icon{
+    filter: brightness(0) saturate(100%) invert(32%) sepia(32%) saturate(1057%) hue-rotate(143deg) brightness(93%) contrast(92%);
+}
+.service-card:hover .bg-forth{
+    background-color: #fff !important;
+}
 /*========================
       suitable
 ========================*/
@@ -1431,8 +1478,8 @@ padding-block: 100px;
 
 .image-wrapper {
   position: relative;
-  bottom: 25%;
-  right: 7%;
+  bottom: 15%;
+  right: 10%;
 }
 
 /*========================
@@ -2098,7 +2145,7 @@ padding-block: 100px;
     color: #fff;
 }
 
-/* تنسيق الصور والأنيميشن */
+/* تنسيق الصور والآنيميشن */
 .gallery-item {
     transition: transform 0.4s ease, opacity 0.4s ease;
 }
