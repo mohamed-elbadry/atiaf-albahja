@@ -509,7 +509,9 @@ select:valid + .required-star{
   min-height: 346px;
   height: 100%;
 }
-
+.h-244{
+  height: 244px;
+}
 .h-400 {
   min-height: 400px;
   height: 100%;
