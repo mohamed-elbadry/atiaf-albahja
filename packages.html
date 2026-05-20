@@ -68,7 +68,7 @@
         </div>
         <!--End-Uper-nav-->
         <!--Start-nav-->
-       <nav class="navbar navbar-expand-lg navbar-light w-100" id="navgate">
+        <nav class="navbar navbar-expand-lg navbar-light w-100" id="navgate">
             <div class="container">
                 <a class="navbar-brand" href="#">
                     <img src="img/logo/logo.svg" alt="logo" class="pl-150">
@@ -87,7 +87,7 @@
                         <li class="nav-item">
                             <a class="nav-link text-third fw-bold fs-16" href="about.html">من نحن</a>
                         </li>
-                       <li class="nav-item position-relative dropdown-custom">
+                        <li class="nav-item position-relative dropdown-custom">
                             <a class="nav-link text-third fw-bold fs-16 d-inline-flex align-items-center"
                                 href="service.html">
                                 خدماتنا
@@ -103,7 +103,7 @@
                                 <li>
                                     <a href="service-two.html"
                                         class="dropdown-link text-primary fw-bold fs-16-decoration-none d-flex justify-content-between align-items-center py-2 px-2">
-                                       فرقة أطياف العرضة السعودية
+                                        فرقة أطياف العرضة السعودية
                                     </a>
                                 </li>
                                 <li>
@@ -127,7 +127,8 @@
                             <a class="nav-link text-third fw-bold fs-16" href="contactus.html">تواصل معنا</a>
                         </li>
                     </ul>
-                    <form class="d-flex align-items-center gap-3 px-3 position-relative search-form">
+                    <div class="d-flex g-5 justify-content-center align-items-center"> 
+                        <form class="d-flex align-items-center gap-3 px-3 position-relative search-form">
                         <!-- Search Icon -->
                         <div class="icon-circle border rounded-circle p-2 search-icon">
                             <a href="javascript:void(0)">
@@ -147,6 +148,7 @@
                             <span class="visitorCount">0</span> زائر
                         </span>
                     </div>
+                </div>
                 </div>
             </div>
         </nav>
@@ -201,216 +203,260 @@
                 <img src="img/background/small-offer.png" alt="" class="filter-info mt-40">
             </div>
             <!-- Cards -->
-           
-                <div class="row py-4">
-                    <div class="col-md-4">
-                        <div class="service-card bg-third r-24 border-serv p-4 h-100 d-flex flex-column">
-                            <div class="bg-forth rounded-circle w-48 h-48 d-flex align-items-center justify-content-center">
-                                <img src="img/icon/boxicons_medal-alt-filled.svg" alt="music">
-                            </div>
-                            <h3 class="service-title fw-bold fs-20 text-brand mt-2">
-                                الباقة البرونزية
-                            </h3>
-                            <p class="fw-bold fs-32 text-primary lh-150 m-0 py-2">
-                                (12)
-                                <span class="fw-bold fs-16 text-primary lh-150">شخص</span>
-                            </p>
-                            <p class="text-secondary fw-bold fs-16 m-0 pb-2">
-                                مميزات الباقة
-                            </p>
-                            <ul class="package-features list-unstyled m-0 p-0">
-                                <li class="fw-Regular fs-14 text-brand">فرقة متخصصة في تقديم الفلكلور الفني الأصيل
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">فنان وجبيس ( 2 فرد )</li>
-                                <li class="fw-Regular fs-14 text-brand">فريق إيقاعات الدفوف وعددهم 4</li>
-                                <li class="fw-Regular fs-14 text-brand">5 أشخاص لأداء الفلكلور</li>
-                                <li class="fw-Regular fs-14 text-brand">أحدث الآنظمة الصوتية الاحترافية</li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                        تصوير كاميرتين فيديو احترافية
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                       كاميرا فوتوغراف احترافية متنقلة+كاميرا فوتوغراف باستديو ثابت بكامل التجهيزات 
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                      سقيا زمزم
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                     اضاءات وليزرات 
-                                </li>
-                                 <li class="fw-Regular fs-14 text-brand">
-                                    أجهزة بخار
-                                </li>
-                                  <li class="fw-Regular fs-14 text-brand">
-                                   بروجكتر وشاشة عرض 
-                                </li>
-                                 <li class="fw-Regular fs-14 text-brand">
-                                  طباعة البومين 80 صورة ديجيتال بجودة عالية ويحوي [مجلة + مطوية+ ميني البوم + صورة كبيرة برواز + سي دي بالتصميم] مونتاج لكامل الحفل
-                                </li>
-                            </ul>
-                            <div class="text-center py-3 mt-auto">
-                                <a href="diamondpackage.html"
-                                    class="text-third bg-primary fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center justify-content-center gap-2 text-decoration-none w-100">
-                                     أطلب الباقة الآن
-                                    <img src="img/icon/icon-double-up.svg" alt="arrow" class="white-icon">
-                                </a>
-                            </div>
+            <div class="row py-3">
+                <div class="col-md-6 py-2">
+                    <div class="select-wrapper position-relative">
+                        <span class="select-label text-primary fs-16 fw-Regular bg-third">
+                            الخدمة
+                        </span>
+                        <div
+                            class="custom-select-box d-inline-flex align-items-center justify-content-between bg-third border rounded-pill px-3 py-2 w-100">
+                            <select
+                                class="custom-select border-0 bg-transparent shadow-none fs-16 fw-Regular text-font w-100">
+                                <option>
+                                    فرقة اطياف الشعبية
+                                </option>
+                                <option>
+                                    فرقة اطياف العارضة
+                                </option>
+                                <option>
+                                    فرقة اطياف التصوير الأحترافي
+                                </option>
+                            </select>
+                            <img src="img/icon/arrow-up-2-light.svg" alt="icon" width="18" height="18">
                         </div>
-
                     </div>
-                    <div class="col-md-4">
-                        <div class="service-card bg-third r-24 border-serv p-4 h-100 d-flex flex-column">
-                                <div
-                                    class="bg-forth rounded-circle w-48 h-48 d-flex align-items-center justify-content-center">
-                                    <img src="img/icon/material-symbols.svg" alt="music">
-                                </div>
-                                <h3 class="service-title fw-bold fs-20 text-brand mt-2">
-                                    الباقة الفضية
-                                </h3>
-                                <p class="fw-bold fs-32 text-primary lh-150 m-0 py-2">
-                                    (15)
-                                    <span class="fw-bold fs-16 text-primary lh-150">شخص</span>
-                                </p>
-                                <p class="text-secondary fw-bold fs-16 m-0 pb-2">
-                                    مميزات الباقة
-                                </p>
-                                <ul class="package-features list-unstyled m-0 p-0">
-                                    <li class="fw-Regular fs-14 text-brand">فرقة متخصصة في تقديم الفلكلور الفني الأصيل
-                                    </li>
-                                    <li class="fw-Regular fs-14 text-brand">فنان وجبيس ( 2 فرد )</li>
-                                    <li class="fw-Regular fs-14 text-brand">فريق إيقاعات الدفوف وعددهم 4</li>
-                                    <li class="fw-Regular fs-14 text-brand">7 أشخاص لأداء الفلكلور</li>
-                                    <li class="fw-Regular fs-14 text-brand">أحدث الآنظمة الصوتية الاحترافية</li>
-                                     <li class="fw-Regular fs-14 text-brand">
-                                        تصوير كاميرتين فيديو احترافية
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                       كاميرا فوتوغراف احترافية متنقلة+كاميرا فوتوغراف باستديو ثابت بكامل التجهيزات 
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                      سقيا زمزم
-                                </li>
-                                <li class="fw-Regular fs-14 text-brand">
-                                     اضاءات وليزرات 
-                                </li>
-                                 <li class="fw-Regular fs-14 text-brand">
-                                    أجهزة بخار
-                                </li>
-                                  <li class="fw-Regular fs-14 text-brand">
-                                   بروجكتر وشاشة عرض 
-                                </li>
-                                 <li class="fw-Regular fs-14 text-brand">
-                                  طباعة البومين 80 صورة ديجيتال بجودة عالية ويحوي [مجلة + مطوية+ ميني البوم + صورة كبيرة برواز + سي دي بالتصميم] مونتاج لكامل الحفل
-                                </li>
-                                </ul>
-                                <div class="text-center py-3 mt-auto">
-                                    <a href="diamondpackage.html"
-                                        class="text-third bg-primary fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center justify-content-center gap-2 text-decoration-none w-100">
-                                       أطلب الباقة الآن
-                                        <img src="img/icon/icon-double-up.svg" alt="arrow" class="white-icon">
-                                    </a>
-                                </div>
-                            </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="service-card bg-primary r-24 h-100 border-serv p-4">
-                            <div
-                                class="bg-circle rounded-circle w-48 h-48 d-flex align-items-center justify-content-center">
-                                <img src="img/icon/crown-rounded.svg" alt="music">
-                            </div>
-                            <h3 class="service-title fw-bold fs-24 text-third mt-2">
-                                الباقة الـ vip
-                            </h3>
-                            <p class="fw-bold fs-32 text-person lh-150 m-0 py-2">
-                                (21)
-                                <span class="fw-bold fs-16 text-person lh-150">شخص</span>
-                            </p>
-                            <p class="text-secondary fw-bold fs-16 m-0 pb-2">
-                                مميزات الباقة
-                            </p>
-                            <ul class="list-unstyled d-flex flex-column g-8">
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">فرقة متخصصة في تقديم الفلكلور الفني
-                                        الأصيل</span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                        فنان وجسيس ( 2 فرد )
-                                    </span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                       فريق إيقاعات الدفوف وعددهم 4
-                                    </span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                      13 شخص لآداء الفلكلور (ينبعاوي - زفة - مجس - مزمار - خبيتي - خطوة جنوبية - عجل - سامري .....)
-                                    </span>
-                                </li>
-                                 <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                      أحدث الآنظمة الصوتية الاحترافية نظام متكامل يتكون من mixer  و 4 speaker يشرف عليها مهندس صوت متخصص 1
-                                    </span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                        تصوير كاميرتين فيديو احترافية
-                                    </span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                       كاميرا فوتوغراف احترافية متنقلة+كاميرا فوتوغراف باستديو ثابت بكامل التجهيزات 
-                                    </span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                      سقيا زمزم
-                                    </span>
-                                </li>
-                                <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                     اضاءات وليزرات 
-                                    </span>
-                                </li>
-                                 <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                    أجهزة بخار
-                                    </span>
-                                </li>
-                                  <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                   بروجكتر وشاشة عرض 
-                                    </span>
-                                </li>
-                                 <li class="d-flex align-items-start gap-2">
-                                    <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
-                                    <span class="fs-14 fw-Regular text-third">
-                                  طباعة البومين 80 صورة ديجيتال بجودة عالية ويحوي [مجلة + مطوية+ ميني البوم + صورة كبيرة برواز + سي دي بالتصميم] مونتاج لكامل الحفل
-                                    </span>
-                                </li>
-                            </ul>
-                            <div class="text-center py-3">
-                                 <a href="#"
-                                class="text-primary bg-third fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center justify-content-center gap-2 text-decoration-none w-100">
-                                 أطلب الباقة الآن
-                                <img src="img/icon/icon-double-up.svg" alt="arrow">
-                            </a>
-                            </div>
-                        </div>
                 </div>
+                <div class="col-md-6 py-2">
+                    <div class="select-wrapper position-relative">
+                        <span class="select-label text-primary fs-16 fw-Regular bg-third">
+                           الباقات
+                        </span>
+
+                        <div
+                            class="custom-select-box d-inline-flex align-items-center justify-content-between bg-third border rounded-pill px-3 py-2 w-100">
+
+                            <input type="text" placeholder="ابحث باسم الباقة"
+                                class="border-0 bg-transparent shadow-none fs-16 fw-Regular text-font w-100">
+
+                            <img src="img/icon/search.svg" alt="icon" width="18" height="18">
+                        </div>
+                    </div>
                 </div>
             </div>
+            <div class="row py-4">
+                <div class="col-md-4">
+                    <div class="service-card-pack bg-third r-24 border-serv p-4 h-100 d-flex flex-column">
+                        <div class="bg-forth rounded-circle w-48 h-48 d-flex align-items-center justify-content-center">
+                            <img src="img/icon/boxicons_medal-alt-filled.svg" alt="music">
+                        </div>
+                        <h3 class="service-title fw-bold fs-20 text-brand mt-2">
+                            الباقة البرونزية
+                        </h3>
+                        <p class="fw-bold fs-32 text-primary lh-150 m-0 py-2">
+                            (12)
+                            <span class="fw-bold fs-16 text-primary lh-150">شخص</span>
+                        </p>
+                        <p class="text-secondary fw-bold fs-16 m-0 pb-2">
+                            مميزات الباقة
+                        </p>
+                        <ul class="package-features list-unstyled m-0 p-0">
+                            <li class="fw-Regular fs-14 text-brand">فرقة متخصصة في تقديم الفلكلور الفني الأصيل
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">فنان وجبيس ( 2 فرد )</li>
+                            <li class="fw-Regular fs-14 text-brand">فريق إيقاعات الدفوف وعددهم 4</li>
+                            <li class="fw-Regular fs-14 text-brand">5 أشخاص لأداء الفلكلور</li>
+                            <li class="fw-Regular fs-14 text-brand">أحدث الآنظمة الصوتية الاحترافية</li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                تصوير كاميرتين فيديو احترافية
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                كاميرا فوتوغراف احترافية متنقلة+كاميرا فوتوغراف باستديو ثابت بكامل التجهيزات 
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                سقيا زمزم
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                اضاءات وليزرات 
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                أجهزة بخار
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                بروجكتر وشاشة عرض 
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                طباعة البومين 80 صورة ديجيتال بجودة عالية ويحوي [مجلة + مطوية+ ميني البوم + صورة كبيرة
+                                برواز + سي دي بالتصميم] مونتاج لكامل الحفل
+                            </li>
+                        </ul>
+                        <div class="text-center py-3 mt-auto">
+                            <a href="diamondpackage.html"
+                                class="text-third bg-primary fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center justify-content-center gap-2 text-decoration-none w-100">
+                                أطلب الباقة الآن
+                                <img src="img/icon/icon-double-up.svg" alt="arrow" class="white-icon">
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card-pack bg-third r-24 border-serv p-4 h-100 d-flex flex-column">
+                        <div class="bg-forth rounded-circle w-48 h-48 d-flex align-items-center justify-content-center">
+                            <img src="img/icon/material-symbols.svg" alt="music">
+                        </div>
+                        <h3 class="service-title fw-bold fs-20 text-brand mt-2">
+                            الباقة الفضية
+                        </h3>
+                        <p class="fw-bold fs-32 text-primary lh-150 m-0 py-2">
+                            (15)
+                            <span class="fw-bold fs-16 text-primary lh-150">شخص</span>
+                        </p>
+                        <p class="text-secondary fw-bold fs-16 m-0 pb-2">
+                            مميزات الباقة
+                        </p>
+                        <ul class="package-features list-unstyled m-0 p-0">
+                            <li class="fw-Regular fs-14 text-brand">فرقة متخصصة في تقديم الفلكلور الفني الأصيل
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">فنان وجبيس ( 2 فرد )</li>
+                            <li class="fw-Regular fs-14 text-brand">فريق إيقاعات الدفوف وعددهم 4</li>
+                            <li class="fw-Regular fs-14 text-brand">7 أشخاص لأداء الفلكلور</li>
+                            <li class="fw-Regular fs-14 text-brand">أحدث الآنظمة الصوتية الاحترافية</li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                تصوير كاميرتين فيديو احترافية
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                كاميرا فوتوغراف احترافية متنقلة+كاميرا فوتوغراف باستديو ثابت بكامل التجهيزات 
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                سقيا زمزم
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                اضاءات وليزرات 
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                أجهزة بخار
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                بروجكتر وشاشة عرض 
+                            </li>
+                            <li class="fw-Regular fs-14 text-brand">
+                                طباعة البومين 80 صورة ديجيتال بجودة عالية ويحوي [مجلة + مطوية+ ميني البوم + صورة كبيرة
+                                برواز + سي دي بالتصميم] مونتاج لكامل الحفل
+                            </li>
+                        </ul>
+                        <div class="text-center py-3 mt-auto">
+                            <a href="diamondpackage.html"
+                                class="text-third bg-primary fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center justify-content-center gap-2 text-decoration-none w-100">
+                                أطلب الباقة الآن
+                                <img src="img/icon/icon-double-up.svg" alt="arrow" class="white-icon">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card-pack bg-primary r-24 h-100 border-serv p-4">
+                        <div
+                            class="bg-circle rounded-circle w-48 h-48 d-flex align-items-center justify-content-center">
+                            <img src="img/icon/crown-rounded.svg" alt="music">
+                        </div>
+                        <h3 class="service-title fw-bold fs-24 text-third mt-2">
+                            الباقة الـ vip
+                        </h3>
+                        <p class="fw-bold fs-32 text-person lh-150 m-0 py-2">
+                            (21)
+                            <span class="fw-bold fs-16 text-person lh-150">شخص</span>
+                        </p>
+                        <p class="text-secondary fw-bold fs-16 m-0 pb-2">
+                            مميزات الباقة
+                        </p>
+                        <ul class="list-unstyled d-flex flex-column g-8">
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">فرقة متخصصة في تقديم الفلكلور الفني
+                                    الأصيل</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    فنان وجسيس ( 2 فرد )
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    فريق إيقاعات الدفوف وعددهم 4
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    13 شخص لآداء الفلكلور (ينبعاوي - زفة - مجس - مزمار - خبيتي - خطوة جنوبية - عجل -
+                                    سامري .....)
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    أحدث الآنظمة الصوتية الاحترافية نظام متكامل يتكون من mixer  و 4 speaker يشرف عليها
+                                    مهندس صوت متخصص 1
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    تصوير كاميرتين فيديو احترافية
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    كاميرا فوتوغراف احترافية متنقلة+كاميرا فوتوغراف باستديو ثابت بكامل التجهيزات 
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    سقيا زمزم
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    اضاءات وليزرات 
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    أجهزة بخار
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    بروجكتر وشاشة عرض 
+                                </span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <img src="img/icon/check_vip.svg" alt="check" class="mto-3">
+                                <span class="fs-14 fw-Regular text-third">
+                                    طباعة البومين 80 صورة ديجيتال بجودة عالية ويحوي [مجلة + مطوية+ ميني البوم + صورة
+                                    كبيرة برواز + سي دي بالتصميم] مونتاج لكامل الحفل
+                                </span>
+                            </li>
+                        </ul>
+                        <div class="text-center py-3">
+                            <a href="diamondpackage.html"
+                                class="text-primary bg-third fs-16 fw-bold rounded-5 px-3 py-3 d-inline-flex align-items-center justify-content-center gap-2 text-decoration-none w-100">
+                                أطلب الباقة الآن
+                                <img src="img/icon/icon-double-up.svg" alt="arrow">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         </div>
     </section>
@@ -423,7 +469,8 @@
                 <p class="fw-Regular fs-20 text-forth py-3">احجز الآن مع أطياف البهجة، ودع فريقنا يصنع لك حضورًا سعوديًا
                     أصيلًا وتجربة لا تُنسى.</p>
                 <div class="d-flex align-items-center justify-content-center g-20">
-                    <a href="diamondpackage.html" class="order-btn bg-secondary text-third fs-16 fw-extraBold py-2 px-3 rounded-4">
+                    <a href="diamondpackage.html"
+                        class="order-btn bg-secondary text-third fs-16 fw-extraBold py-2 px-3 rounded-4">
                         <img src="img/icon/whatsapp-fill.svg" alt="whatsapp" class="pl-12">
                         إطلب الخدمة الآن
                     </a>
@@ -537,7 +584,7 @@
                                 أبرز قاعات جدة
                             </a>
                         </li>
-                       <li class="pt-3">
+                        <li class="pt-3">
                             <a href="contactus.html" class="text-third fs-16 fw-bold">
                                 <i class="fa-solid fa-chevron-left me-2"></i>
                                 تواصل معنا

@@ -1318,38 +1318,38 @@ padding-block: 100px;
 
 
 /*----------icons---------*/
-.service-card{
+.service-card-pack{
     transition: 0.4s ease;
 }
 
-.service-card:hover{
+.service-card-pack:hover{
     background-color: #0d7285 !important;
 }
 
 /* النصوص تبقى أبيض */
-.service-card:hover h3,
-.service-card:hover p,
-.service-card:hover li,
-.service-card:hover span{
+.service-card-pack:hover h3,
+.service-card-pack:hover p,
+.service-card-pack:hover li,
+.service-card-pack:hover span{
     color: #fff !important;
 }
 
 /* الأيقونة اللي قبل الـ li */
-.service-card:hover .package-features li::before{
+.service-card-pack:hover .package-features li::before{
     color: #fff;
 }
 
 /* الزرار */
-.service-card:hover a{
+.service-card-pack:hover a{
     background-color: #fff !important;
     color: #0d7285 !important;
 }
 
 /* الأيقونة جوه الزرار */
-.service-card:hover .white-icon{
+.service-card-pack:hover .white-icon{
     filter: brightness(0) saturate(100%) invert(32%) sepia(32%) saturate(1057%) hue-rotate(143deg) brightness(93%) contrast(92%);
 }
-.service-card:hover .bg-forth{
+.service-card-pack:hover .bg-forth{
     background-color: #fff !important;
 }
 /*========================
@@ -2227,7 +2227,7 @@ padding-block: 100px;
     width: 100%;
     height: 100%;
     background-repeat: no-repeat;
-    top: 2%;
+    top: 15%;
     left: 0;
     z-index: -1;
 }
@@ -2239,8 +2239,8 @@ padding-block: 100px;
     width: 100%;
     height: 100%;
     background-repeat: no-repeat;
-    top: 2%;
-    left: 260px;
+    top: 1%;
+    left: 258px;
     z-index: -1;
 }
 /*========================
@@ -2784,6 +2784,18 @@ padding-block: 50px;
     background-repeat: no-repeat;
     top: 45%;
     right: -57%;
+    z-index: -1;
+}
+.zafa::after {
+    background-image: url(../img/background/zafa-back.png);
+    position: absolute;
+    content: '';
+    max-width: 650px;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    top: 49%;
+    left: 80px;
     z-index: -1;
 }
 }
