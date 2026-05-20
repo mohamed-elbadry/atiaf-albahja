@@ -719,6 +719,10 @@ padding-block: 100px;
   width: 200px;
  
 }
+.swiper-nav{
+  position: relative;
+  z-index: 2;
+}
 /*========================
         Uper-nav
   ========================*/
