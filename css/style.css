@@ -395,6 +395,9 @@ input:focus {
     overflow-wrap: break-word;
     word-break: break-word;
 }
+
+
+
 /* .required-star {
     position: absolute;
     top: 50%;
@@ -510,6 +513,21 @@ select:valid + .required-star{
 .h-346 {
   min-height: 346px;
   height: 100%;
+}
+.w-190{
+  width: 190px !important;
+}
+.h-127{
+  height: 127px !important;
+}
+.w-392{
+  width: 392px !important;
+}
+.h-266{
+  height: 266px !important;
+}
+.r-12{
+  border-radius: 12px;
 }
 .w-507{
   width: 507px;
@@ -2172,16 +2190,11 @@ padding-block: 100px;
 
 .gallery {
   display: grid;
-
-  /* ريسبونسيف */
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-
   gap: 12px;
-
-  /* ارتفاع موحد للخلايا */
+  /* grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
   grid-auto-rows: 220px;
-
-  grid-auto-flow: dense;
+  grid-auto-flow: dense; */
 }
 
 .item {

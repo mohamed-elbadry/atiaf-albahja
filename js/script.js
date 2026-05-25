@@ -460,3 +460,12 @@ $('.snapchat-popup').on('click', function(e) {
     
     $('#close-snap').on('click', () => $('#snap-modal').remove());
 });
+
+//------------magnifisc-popup-------------//
+ $('.gallery-wrapper').magnificPopup({
+    delegate: 'a.img-popup',
+    type: 'image',
+    gallery: {
+        enabled: true
+    }
+});
